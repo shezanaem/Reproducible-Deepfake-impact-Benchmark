@@ -1,0 +1,9 @@
+- **FN: factor influence.** Variance share with 1/3 weights: model 45%, human 50%, content 5%. Strongest factor per measure: Variance share → **human**, Drop-one change → **model**, ±50% change → **content**.
+- **FP: factor influence.** Variance share with 1/3 weights: model 35%, human 58%, content 7%. Strongest factor per measure: Variance share → **human**, Drop-one change → **human**, ±50% change → **content**.
+- **Proposed weights** (model, human, content) = (0.32, 0.22, 0.46); sample ranking agrees with the original at Spearman 0.97.
+- **Ranking stability:** the model ranking stays as with 1/3 in 94% (FN) and 100% (FP) of all weightings.
+- **Bidirectional view (Stage I):** best on FN only: **RECCE**; best on FP: **SIA**; best combined: **SIA**.
+- **Training, Orig-FN − CE** (combined Acc-SMI): +0.006 [-0.002, +0.014] → no clear difference.
+- **Training, Prop-Bi − CE** (combined Acc-SMI): +0.018 [+0.009, +0.026] → better.
+- **Training, Prop-Bi − Orig-FN** (combined Acc-SMI): +0.012 [+0.004, +0.020] → better.
+- **Human factor source:** PROXY (no human ratings supplied).
