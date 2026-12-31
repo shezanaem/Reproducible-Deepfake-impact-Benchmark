@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Save code and results to GitHub.   bash push_results.sh = once,   bash push_results.sh loop = every 5 minutes until Ctrl+C
+# Save code and results to GitHub.   bash push_results.sh = once,   bash push_results.sh loop [seconds] = repeat (default 60) until Ctrl+C
 SRC="/home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision"
 DST="/home/tempadmin2/Desktop/CV/Reproducible-Deepfake-impact-Benchmark"     # small copy: code and results only
 export GIT_TERMINAL_PROMPT=0
@@ -14,4 +14,4 @@ once() (
   git add -A; git diff --cached --quiet || git commit -q -m "Results update $(date '+%Y-%m-%d %H:%M')"
   if git push -q origin HEAD:main; then echo "$(date +%H:%M) saved on GitHub"; else echo "$(date +%H:%M) PUSH FAILED - results are saved in the local copy, next run tries again"; exit 1; fi
 ) 9> /tmp/push_results_$UID.lock
-if [ "$1" = loop ]; then while true; do once; sleep 300; done; else once; fi
+if [ "$1" = loop ]; then while true; do once; sleep "${2:-60}"; done; else once; fi
