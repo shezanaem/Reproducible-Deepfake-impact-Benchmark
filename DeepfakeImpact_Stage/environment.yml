@@ -1,0 +1,39 @@
+name: Gen-Deepfake_benchmark
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy=1.26.4
+  - pandas
+  - opencv
+  - scikit-image
+  - scikit-learn
+  - scipy
+  - pyyaml
+  - yacs
+  - tqdm
+  - matplotlib
+  - psutil
+  - fvcore
+  - pip:
+      - torch==2.5.1+cu121
+      - torchvision==0.20.1+cu121
+      - torchaudio==2.5.1+cu121
+      - albumentations==1.1.0
+      - timm>=1.0.0
+      - opencv-contrib-python>=4.10.0
+      - efficientnet-pytorch>=0.7.1
+      - einops>=0.8.0
+      - kornia>=0.8.0
+      - torch-geometric>=2.7.0
+      - transformers>=4.40.0
+      - clip==1.0
+      - dlib>=19.24.0
+      - mediapipe>=0.10.14
+      - imgaug>=0.4.0
+      - lmdb>=1.7.0
+      - wandb>=0.25.0
+      - tensorboard>=2.20.0
