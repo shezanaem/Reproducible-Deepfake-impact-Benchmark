@@ -1,0 +1,144 @@
+# Effort (Effective Forgery Detection) Configuration
+
+
+# Method information
+method: effort
+level: frame  # Effort is a frame-level method
+return_pair: false  # Effort uses single frames
+
+# Model configuration
+model:
+  # CLIP model path (optional, will download from HuggingFace if not provided)
+  # Download from: https://huggingface.co/openai/clip-vit-large-patch14
+  # If you have it locally, provide the path, otherwise leave as null
+  clip_model_path: null
+  
+  # SVD decomposition rank
+  # Number of top singular values to keep frozen (r in paper)
+  # For ViT-L/14: feature_dim=1024, so use r=1023 to train only 1 singular value
+  svd_rank: 1023
+  
+  num_classes: 2
+  freeze_backbone: true  # Freeze main weights, only train SVD residuals
+  pretrained: true  # Use pretrained CLIP weights
+
+# Dataset configuration
+dataset:
+  # Available datasets (name -> fake methods | real):
+  #   FaceForensics++   : FF-DF, FF-F2F, FF-FS, FF-NT | FF-real
+  #   Celeb-DF-v2       : CelebDF-fake | CelebDF-real, CelebDF-YouTube
+  #   DFDCP             : DFDCP-A-fake, DFDCP-B-fake | DFDCP-real
+  #   UADFV             : UADFV-fake | UADFV-real
+  #   WildDeepfake      : WildDF-fake | WildDF-real
+  # Multi-dataset training example:
+  #   name: [FaceForensics++, DFDCP]
+  #   manipulation_methods:
+  #     - [FF-DF, FF-F2F, FF-FS, FF-NT]
+  #     - [DFDCP-A-fake, DFDCP-B-fake]
+  # Cross-domain test: python train/test.py --config <cfg> --checkpoint <ckpt> --no-wandb
+  name: FaceForensics++
+  json_path: ./preprocessing/dataset_json
+  
+  # Manipulation methods (fake videos to train on)
+  manipulation_methods:
+    - FF-DF
+    - FF-F2F
+    - FF-FS
+    - FF-NT
+  
+  # Auto-detect and load real videos by checking label field in JSON
+  include_real: true
+  
+  # CLIP-ViT-L/14 uses 224x224 resolution
+  resolution: 224
+  
+  # Training set size limit (only applies to train split, not val/test)
+  # Set to null to disable limit
+  max_train_videos_per_label: 3000
+  
+  # Effort sampling strategy: uniform frame sampling
+  # Sample num_frames from each video uniformly
+  num_frames: 8  # Number of frames to sample per video
+
+# Data augmentation configuration
+data_augmentation:
+  # Use method-specific augmentation or CommonTransform
+  # CommonTransform provides simple HorizontalFlip augmentation
+  # Method-specific augmentation uses standard albumentations pipeline
+  use_method_specific: false  # Use CommonTransform for simplicity
+  
+  # Note: Effort uses CLIP normalization in transform
+  # Mean: [0.48145466, 0.4578275, 0.40821073]
+  # Std: [0.26862954, 0.26130258, 0.27577711]
+
+# CLIP-specific normalization (different from ImageNet)
+normalize:
+  mean: [0.48145466, 0.4578275, 0.40821073]
+  std: [0.26862954, 0.26130258, 0.27577711]
+
+# Loss configuration
+loss:
+  type: cross_entropy  # Standard cross entropy loss
+
+# Training configuration
+training:
+  batch_size: 15
+  num_epochs: 1
+  accumulation_steps: 1
+  
+  # Optimizer (Adam recommended for fine-tuning)
+  optimizer:
+    type: adam
+    lr: 0.0002
+    betas: [0.9, 0.999]
+    eps: 1e-8
+    weight_decay: 0.0005
+  
+  # Learning rate scheduler
+  scheduler:
+    type: step
+    step_size: 5
+    gamma: 0.5
+  
+  # Checkpoint saving
+  save_epoch: 1
+  save_ckpt: true
+
+# Evaluation configuration
+evaluation:
+  batch_size: 15
+  
+  # For frame-level methods, aggregate to video-level in test
+  video_level_test: true
+  aggregation_method: average_prob  # 'majority_vote' or 'average_prob'
+
+# Logging configuration
+logging:
+  log_dir: ./train/logs/effort
+  use_wandb: true
+  wandb_project: Gen_Deepfake_Benchmark
+  wandb_entity: null  # Set to your wandb username/team
+  wandb_name: effort_experiment
+  wandb_dir: ./train/wandb_logs/effort
+  
+  # Metrics to log
+  log_metrics:
+    - acc
+    - auc
+    - eer
+    - ap
+  
+  # Whether to log prediction details
+  log_predictions: true
+  log_misclassified: true
+  log_probabilities: true
+
+# Device configuration
+device:
+  cuda: true
+  gpu_id: 0
+  num_workers: 1
+  pin_memory: true
+
+# Random seed
+seed: 42

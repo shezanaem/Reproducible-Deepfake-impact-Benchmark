@@ -1,0 +1,10 @@
+folder,videos,frames,model_weights,other,status
+Open-Sora-Dataset,0,0,0,11,"code repository, no videos"
+SEINE,0,0,0,37,"code repository, no videos"
+celeb_df_v2,6529,0,0,2,usable
+dfdc_10,19909,0,0,11,usable
+ff_c23,7000,0,0,11,usable
+pika,0,0,0,0,EMPTY folder
+svd_img2vid_xt,0,0,8,11,"model weights, not videos"
+uadfv,0,0,0,0,EMPTY folder
+wild_deepfake,0,2361,0,1,usable

@@ -1,0 +1,126 @@
+# ========================================
+# SSTGNN Configuration for Gen_Deepfake Benchmark
+# ========================================
+
+# Basic Information
+method: sstgnn
+task_type: deepfake
+level: video
+
+# Model Architecture
+model:
+  name: MMTGNN
+  num_features: 128
+  num_classes: 2
+  back_method: resnet50       # resnet18 or resnet50
+  hidden_dim: 128
+  num_frame_layers: 3
+  num_diff_layers: 1
+  num_frames: 8               # Temporal window size
+  num_patches: 49             # 7x7 grid
+  similarity_threshold: 0.8
+  dropout_rate: 0.1
+  multi_head: 8               # -1 = use projection weights instead
+  temporal_window: 2
+  pretrained: null
+
+# Dataset Configuration
+dataset:
+  name: FaceForensics++
+  manipulation_methods:
+    - FF-DF
+    - FF-F2F
+    - FF-FS
+    - FF-NT
+
+  json_path: ./preprocessing/dataset_json
+  include_real: true
+  max_train_videos_per_label: 3000
+
+  # SSTGNN-specific
+  resolution: 224             # Frame resize before patching
+  patch_size: [32, 32]        # Patch dimensions (produces 7x7=49 patches from 224x224)
+  max_windows_per_video: 5    # Max sliding windows per video
+  window_stride: null         # Stride for sliding window (null = window_size)
+
+# Data augmentation
+data_augmentation:
+  use_method_specific: false  # SSTGNN does not use heavy augmentation
+
+# Normalization (applied at patch level within the model)
+normalize:
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+
+# Training Configuration
+training:
+  batch_size: 8
+  num_epochs: 200
+  start_epoch: 0
+  accumulation_steps: 2
+
+  optimizer:
+    type: adamw
+    lr: 0.0001
+    betas: [0.9, 0.999]
+    eps: 1e-8
+    weight_decay: 0.0001
+
+  scheduler:
+    type: cosine
+    T_max: 200
+    eta_min: 0.000001
+
+  use_warmup: false
+  save_epoch: 10
+  save_ckpt: true
+
+# Loss Function
+loss:
+  type: cross_entropy
+  label_smoothing: 0.0
+
+# Evaluation Configuration
+evaluation:
+  batch_size: 8
+  metrics:
+    - acc
+    - auc
+    - eer
+    - ap
+
+# Logging
+logging:
+  log_dir: ./train/logs/sstgnn
+  use_wandb: true
+  wandb_project: Gen_Deepfake_Benchmark
+  wandb_entity: null
+  wandb_name: sstgnn_experiment
+  wandb_dir: ./train/wandb_logs/sstgnn
+  log_metrics: [acc, auc, eer, ap]
+  log_predictions: true
+  log_misclassified: true
+  log_probabilities: true
+  frame_aggregation: mean
+
+# Checkpoint
+checkpoint:
+  save_best: true
+  best_metric: auc
+  resume: null
+
+# Hardware
+device:
+  cuda: true
+  gpu_ids: [0]
+  num_workers: 0
+  pin_memory: true
+
+# Reproducibility
+seed: 42
+deterministic: true
+
+# Debug
+debug:
+  enabled: false
+  max_batches: 5

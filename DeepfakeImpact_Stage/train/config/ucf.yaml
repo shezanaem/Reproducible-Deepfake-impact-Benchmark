@@ -1,0 +1,121 @@
+# UCF (Uncovering Common Features) Configuration
+# Reference: UCF: Uncovering Common Features for Generalizable Deepfake Detection, arXiv 2023
+# 
+# USAGE: python train.py --config train/config/ucf.yaml
+# 
+# KEY REQUIREMENTS:
+# 1. Pretrained Xception weights (download from PyTorch model zoo)
+# 2. include_real=true (UCF needs real frames for pairing)
+# 3. Paired training: actual batch size = configured batch_size * 2
+
+# Method information
+method: ucf
+level: frame  # Frame-level detection
+return_pair: true  # Requires paired real+fake images
+
+# Model configuration
+model:
+  encoder_feat_dim: 512  # Xception backbone feature dimension
+  # Pretrained weights: Use the same xception-b5690688.pth as
+  # Copy from reference implementation/training/pretrained/ or use your own pretrained Xception weights
+  # Place file in: train/backbone/pretrained/xception-b5690688.pth
+  pretrained: ./train/backbone/pretrained/xception-b5690688.pth  # Set to null if not available
+  
+# Backbone configuration
+backbone_config:
+  mode: adjust_channel
+  num_classes: 2
+  dropout: false
+
+# Dataset configuration
+dataset:
+  # Available datasets (name -> fake methods | real):
+  #   FaceForensics++   : FF-DF, FF-F2F, FF-FS, FF-NT | FF-real
+  #   Celeb-DF-v2       : CelebDF-fake | CelebDF-real, CelebDF-YouTube
+  #   DFDCP             : DFDCP-A-fake, DFDCP-B-fake | DFDCP-real
+  #   UADFV             : UADFV-fake | UADFV-real
+  #   WildDeepfake      : WildDF-fake | WildDF-real
+  # Multi-dataset training example:
+  #   name: [FaceForensics++, DFDCP]
+  #   manipulation_methods:
+  #     - [FF-DF, FF-F2F, FF-FS, FF-NT]
+  #     - [DFDCP-A-fake, DFDCP-B-fake]
+  # Cross-domain test: python train/test.py --config <cfg> --checkpoint <ckpt> --no-wandb
+  name: Celeb-DF-v1
+  json_path: ./preprocessing/dataset_json
+  
+  # Manipulation methods (fake videos to train on)
+  # Change these when switching datasets - see comments above for each dataset's methods
+  manipulation_methods:
+    - CelebDF-fake
+  
+  # Auto-detect and load real videos by checking label field in JSON
+  # REQUIRED: UCF needs real frames for pairing during training
+  include_real: true
+  resolution: 256  # Match preprocessing resolution
+  num_frames: 4  # Frames per video (uniform sampling)
+  
+  # Training set size limit (only applies to train split, not val/test)
+  # Limits maximum number of videos per label (real/fake) in training set
+  # Set to null to disable limit
+  max_train_videos_per_label: 3000 # Example: 100 to limit to 100 real + 100 fake videos
+
+# Data augmentation
+data_augmentation:
+  use_method_specific: true  # UCF-specific augmentation
+  pair: true  # REQUIRED for training
+  # Augmentation: HorizontalFlip, Rotation(±10°), Blur, Brightness/Contrast, Compression
+
+# Normalization
+normalize:
+  mean: [0.5, 0.5, 0.5]
+  std: [0.5, 0.5, 0.5]
+
+# Loss configuration
+loss:
+  type: ucf  # Combined: cls + 0.1*spe + 0.3*rec + 0.05*con
+
+# Training configuration
+training:
+  batch_size: 8   # Actual batch=16*2=32 (paired samples)
+  num_epochs: 1
+  accumulation_steps: 1
+  optimizer:
+    type: adam
+    lr: 0.0002
+    betas: [0.9, 0.999]
+    eps: 1e-8
+    weight_decay: 0.0005
+  scheduler:
+    type: null  # No scheduler
+  save_epoch: 1
+  save_ckpt: false
+
+# Evaluation configuration
+evaluation:
+  batch_size: 16
+  video_level_test: true  # Aggregate frame predictions to video
+  aggregation_method: majority_vote
+
+# Logging
+logging:
+  log_dir: ./train/logs/ucf
+  use_wandb: true
+  wandb_project: Gen_Deepfake_Benchmark
+  wandb_entity: null  # Your wandb username
+  wandb_name: ucf_experiment
+  wandb_dir: ./train/wandb_logs/ucf
+  log_metrics: [acc, auc, eer, ap]
+  log_predictions: true
+  log_misclassified: true
+  log_probabilities: true
+
+# Device
+device:
+  cuda: true
+  gpu_id: 0
+  num_workers: 1
+  pin_memory: true
+
+# Misc
+seed: 42

@@ -1,0 +1,177 @@
+# ========================================
+# FaceXray Configuration for Gen_Deepfake Benchmark
+# ========================================
+
+# Basic Information
+method: facexray
+task_type: deepfake  # Options: 'deepfake', 'ai_generated', 'both'
+level: frame  # Options: 'frame', 'video' (FaceXray is frame-level)
+
+# Model Architecture
+model:
+  name: FaceXrayModel
+  num_class: 2
+  # Path to HRNet-W48 ImageNet pretrained weights (relative to project root)
+  # Download from: https://github.com/HRNet/HRNet-Image-Classification
+  # Set to null to train from scratch
+  pretrained: ./train/backbone/pretrained/hrnetv2_w48_imagenet_pretrained.pth
+
+# Dataset Configuration
+dataset:
+  # Available datasets (name -> fake methods | real):
+  #   FaceForensics++   : FF-DF, FF-F2F, FF-FS, FF-NT | FF-real
+  #   Celeb-DF-v2       : CelebDF-fake | CelebDF-real, CelebDF-YouTube
+  #   DFDCP             : DFDCP-A-fake, DFDCP-B-fake | DFDCP-real
+  #   UADFV             : UADFV-fake | UADFV-real
+  #   WildDeepfake      : WildDF-fake | WildDF-real
+  # Multi-dataset training example:
+  #   name: [FaceForensics++, DFDCP]
+  #   manipulation_methods:
+  #     - [FF-DF, FF-F2F, FF-FS, FF-NT]
+  #     - [DFDCP-A-fake, DFDCP-B-fake]
+  # Cross-domain test: python train/test.py --config <cfg> --checkpoint <ckpt> --no-wandb
+  name: FaceForensics++
+  manipulation_methods:
+    - FF-DF
+    - FF-F2F
+    - FF-FS
+    - FF-NT
+  
+  json_path: ./preprocessing/dataset_json
+  
+  # Auto-detect and load real videos by checking label field in JSON
+  include_real: true
+  
+  # Training set size limit (only applies to train split)
+  max_train_videos_per_label: 3000
+  
+  # Frame sampling parameters (frame-level method)
+  num_frames: 32  # Number of frames to sample from each video
+  
+  # Image preprocessing
+  resolution: 256  # Input image size (FaceXray uses 256x256)
+  
+  # Dataset type: 'blend' for BI on-the-fly generation, 'frame' for standard
+  dataset_type: blend
+  
+  # Mask (boundary) supervision
+  # When dataset_type='blend': masks are generated on-the-fly as blending boundaries
+  # When true, model uses dual loss: cls_loss + 1000 * mask_loss
+  with_mask: true
+
+# Data augmentation configuration
+data_augmentation:
+  # Use method-specific augmentation (FaceXray's original pipeline)
+  # FaceXray original training uses blended augmentation:
+  # - RGBShift, HueSaturationValue, RandomBrightnessContrast, ImageCompression
+  # If false, uses CommonTransform (simple HorizontalFlip + Resize + Normalize)
+  use_method_specific: true
+  
+  # FaceXray augmentation parameters (from original ff_blend.py)
+  flip_prob: 0.5
+  rgb_shift_prob: 0.3
+  hsv_prob: 0.3
+  brightness_prob: 0.3
+  compression_prob: 0.5
+  quality_lower: 40
+  quality_upper: 100
+
+# Normalization (FaceXray uses [0.5, 0.5, 0.5])
+normalize:
+  mean: [0.5, 0.5, 0.5]
+  std: [0.5, 0.5, 0.5]
+
+# Training Configuration
+training:
+  batch_size: 8
+  num_epochs: 2
+  start_epoch: 0
+  
+  # Gradient accumulation
+  accumulation_steps: 2
+  
+  # Optimizer
+  optimizer:
+    type: adam
+    lr: 0.0002
+    betas: [0.9, 0.999]
+    eps: 1e-8
+    weight_decay: 0.0005
+    amsgrad: false
+  
+  # Learning rate scheduler
+  scheduler:
+    type: null  # Options: 'step', 'cosine', 'polynomial', null
+    step_size: 5
+    gamma: 0.5
+  
+  # Warmup
+  use_warmup: false
+  warmup_epochs: 0
+  
+  # Checkpoint saving
+  save_epoch: 1
+  save_ckpt: true
+  
+# Loss Function
+loss:
+  # FaceXray uses dual loss:
+  # - cls_loss: CrossEntropy for classification
+  # - mask_loss: MSE for face x-ray (boundary) prediction
+  # Combined: loss = cls_loss + 1000 * mask_loss (when mask available)
+  type: cross_entropy
+  label_smoothing: 0.0
+
+# Evaluation Configuration
+evaluation:
+  batch_size: 16
+  
+  # Metrics to compute
+  metrics:
+    - acc      # Accuracy
+    - auc      # Area Under ROC Curve
+    - eer      # Equal Error Rate
+    - ap       # Average Precision
+
+# Logging configuration
+logging:
+  log_dir: ./train/logs/facexray
+  use_wandb: true
+  wandb_project: Gen_Deepfake_Benchmark
+  wandb_entity: null
+  wandb_name: facexray_experiment
+  wandb_dir: ./train/wandb_logs/facexray
+  
+  # Metrics to log
+  log_metrics:
+    - acc
+    - auc
+    - eer
+    - ap
+  
+  # Whether to log prediction details
+  log_predictions: true
+  log_misclassified: true
+  log_probabilities: true
+
+# Checkpoint
+checkpoint:
+  save_best: true
+  best_metric: auc
+  resume: null
+
+# Hardware Configuration
+device:
+  cuda: true
+  gpu_ids: [0]
+  num_workers: 0
+  pin_memory: true
+
+# Reproducibility
+seed: 1024
+deterministic: true
+
+# Debug Mode
+debug:
+  enabled: false
+  max_batches: 3

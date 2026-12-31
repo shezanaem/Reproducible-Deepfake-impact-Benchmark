@@ -1,0 +1,9 @@
+2026-12-31 13:10:24 - __main__ - INFO - Using config: /home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/preprocessing/config.yaml
+2026-12-31 13:10:24 - __main__ - INFO - Dataset: wild_deepfake -> /home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/datasets/wild_deepfake
+2026-12-31 13:10:24 - __main__ - INFO - ================================================================================
+2026-12-31 13:10:24 - __main__ - INFO - Detected pre-extracted frames under: /home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/datasets/wild_deepfake/thesis_test_frames
+2026-12-31 13:10:24 - __main__ - INFO - ================================================================================
+2026-12-31 13:10:46 - __main__ - INFO - [real] Landmarks generated for 30 video folders -> /home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/datasets/wild_deepfake/landmarks_81/real
+2026-12-31 13:10:47 - __main__ - INFO - [real] Masks generated for 30 video folders -> /home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/datasets/wild_deepfake/masks/real
+2026-12-31 13:11:09 - __main__ - INFO - [fake] Landmarks generated for 30 video folders -> /home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/datasets/wild_deepfake/landmarks_81/fake
+2026-12-31 13:11:11 - __main__ - INFO - [fake] Masks generated for 30 video folders -> /home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/datasets/wild_deepfake/masks/fake

@@ -1,0 +1,167 @@
+# ========================================
+# I3D Configuration for Gen_Deepfake Benchmark
+# ========================================
+# Reference:
+# @inproceedings{carreira2017quo,
+#   title={Quo vadis, action recognition? a new model and the kinetics dataset},
+#   author={Carreira, Joao and Zisserman, Andrew},
+#   booktitle={CVPR},
+#   year={2017}
+# }
+
+# Basic Information
+method: i3d
+task_type: deepfake  # Options: 'deepfake', 'ai_generated', 'both'
+level: video  # I3D is a video-level method
+
+# Model Architecture
+model:
+  name: I3D_Model
+  num_class: 1  # Binary classification with sigmoid (single output)
+  clip_size: 16  # Number of frames per video clip (temporal dimension)
+  # Kinetics pretrained model from reference implementation (REQUIRED for proper training!)
+  pretrained: ./train/backbone/pretrained/I3D_8x8_R50.pth
+  # I3D specific ResNet config (from SlowFast)
+  arch: i3d
+  depth: 50  # ResNet depth
+  dropout_rate: 0.5
+
+# Dataset Configuration
+dataset:
+  # Available datasets (name -> fake methods | real):
+  #   FaceForensics++   : FF-DF, FF-F2F, FF-FS, FF-NT | FF-real
+  #   Celeb-DF-v2       : CelebDF-fake | CelebDF-real, CelebDF-YouTube
+  #   DFDCP             : DFDCP-A-fake, DFDCP-B-fake | DFDCP-real
+  #   UADFV             : UADFV-fake | UADFV-real
+  #   WildDeepfake      : WildDF-fake | WildDF-real
+  # Multi-dataset training example:
+  #   name: [FaceForensics++, DFDCP]
+  #   manipulation_methods:
+  #     - [FF-DF, FF-F2F, FF-FS, FF-NT]
+  #     - [DFDCP-A-fake, DFDCP-B-fake]
+  # Cross-domain test: python train/test.py --config <cfg> --checkpoint <ckpt> --no-wandb
+  name: FaceForensics++
+  manipulation_methods:
+    - FF-DF
+    - FF-F2F
+    - FF-FS
+    - FF-NT
+  
+  json_path: ./preprocessing/dataset_json
+  
+  # Auto-detect and load real videos by checking label field in JSON
+  include_real: true
+  
+  # Training set size limit
+  max_train_videos_per_label: 3000
+  
+  # Video sampling parameters for I3D
+  clip_size: 16  # Number of frames to sample from each video (must match model.clip_size)
+  sparse_span: 150  # Max frames to consider for sampling
+  
+  # Image preprocessing
+  resolution: 224  # I3D uses 224x224 input size
+  crop_size: 224
+
+# Data augmentation configuration
+data_augmentation:
+  # Use method-specific augmentation (I3D's original augmentation pipeline)
+  use_method_specific: true
+  
+  # I3D augmentation parameters
+  train_jitter_scales: [256, 320]  # Scale jittering for training
+  random_flip: true  # Horizontal flip
+
+# Normalization (I3D uses 0.5 for mean and std, matching  original)
+normalize:
+  mean: [0.5, 0.5, 0.5]
+  std: [0.5, 0.5, 0.5]
+
+# Training Configuration
+training:
+  batch_size: 4  # I3D needs smaller batch due to 3D convolutions
+  num_epochs: 20
+  start_epoch: 0
+  
+  # Gradient accumulation (to simulate larger batch size)
+  accumulation_steps: 4
+  
+  # Optimizer (Adam, matching  original)
+  optimizer:
+    type: adam
+    lr: 0.0002
+    betas: [0.9, 0.999]
+    weight_decay: 0.0005
+  
+  # Learning rate scheduler
+  scheduler:
+    type: cosine
+    T_max: 20  # Total epochs
+    eta_min: 1e-6
+  
+  # Warmup
+  use_warmup: true
+  warmup_epochs: 5
+  
+  # Checkpoint saving
+  save_epoch: 1
+  save_ckpt: true
+
+# Loss Function
+loss:
+  type: bce  # Binary Cross Entropy (because I3D uses sigmoid output)
+
+# Evaluation Configuration
+evaluation:
+  batch_size: 4
+  
+  # Metrics to compute
+  metrics:
+    - acc      # Accuracy
+    - auc      # Area Under ROC Curve
+    - eer      # Equal Error Rate
+    - ap       # Average Precision
+
+# Logging configuration
+logging:
+  log_dir: ./train/logs/i3d
+  use_wandb: true
+  wandb_project: Gen_Deepfake_Benchmark
+  wandb_entity: null
+  wandb_name: i3d_experiment
+  wandb_dir: ./train/wandb_logs/i3d
+  
+  # Metrics to log
+  log_metrics:
+    - acc
+    - auc
+    - eer
+    - ap
+  
+  # Whether to log prediction details
+  log_predictions: true
+  log_misclassified: true
+  log_probabilities: true
+  frame_aggregation: mean  # Not used for video-level methods
+
+# Checkpoint
+checkpoint:
+  save_best: true
+  best_metric: auc
+  resume: null
+
+# Hardware Configuration
+device:
+  cuda: true
+  gpu_ids: [0]
+  num_workers: 2
+  pin_memory: true
+
+# Reproducibility
+seed: 42
+deterministic: true
+
+# Debug Mode
+debug:
+  enabled: false
+  max_batches: 10

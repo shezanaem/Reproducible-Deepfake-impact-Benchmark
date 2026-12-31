@@ -1,0 +1,124 @@
+# ========================================
+# D3 Configuration for Gen_Deepfake Benchmark
+# Discrepancy Deepfake Detector (CVPR 2025)
+# ========================================
+
+# Basic Information
+method: d3
+task_type: deepfake
+level: frame
+
+# Model Architecture
+model:
+  name: D3Model
+  num_classes: 1  # BCEWithLogitsLoss (single logit)
+  clip_model: ViT-L/14  # CLIP backbone (frozen)
+  shuffle_times: 1       # Number of shuffled branches
+  original_times: 1      # Number of original branches
+  patch_size: [14]       # Patch size for shuffle (ViT-L/14 uses 14x14 patches)
+  pretrained: null       # Path to pretrained D3 checkpoint (null = train from scratch)
+
+# Dataset Configuration
+dataset:
+  name: FaceForensics++
+  manipulation_methods:
+    - FF-DF
+    - FF-F2F
+    - FF-FS
+    - FF-NT
+
+  json_path: ./preprocessing/dataset_json
+  include_real: true
+  max_train_videos_per_label: 3000
+
+  num_frames: 32
+  resolution: 224  # CLIP ViT-L/14 expects 224x224
+
+# Data augmentation configuration
+data_augmentation:
+  use_method_specific: true
+
+  # D3 augmentation parameters (from original paper):
+  blur_prob: 0.5
+  blur_sig: [0.0, 3.0]   # Gaussian blur sigma range
+  jpg_prob: 0.5
+  jpg_method: [cv2, pil]  # JPEG compression backends
+  jpg_qual: [30, 100]     # JPEG quality range
+
+# Normalization (CLIP-specific)
+normalize:
+  mean: [0.48145466, 0.4578275, 0.40821073]
+  std: [0.26862954, 0.26130258, 0.27577711]
+
+# Training Configuration
+training:
+  batch_size: 32
+  num_epochs: 2
+  start_epoch: 0
+  accumulation_steps: 1
+
+  optimizer:
+    type: adam
+    lr: 0.0001
+    betas: [0.9, 0.999]
+    eps: 1e-8
+    weight_decay: 0.0
+    amsgrad: false
+
+  scheduler:
+    type: null
+
+  use_warmup: false
+  warmup_epochs: 0
+
+  save_epoch: 1
+  save_ckpt: true
+
+# Loss Function
+loss:
+  type: bce
+
+# Evaluation Configuration
+evaluation:
+  batch_size: 64
+  metrics:
+    - acc
+    - auc
+    - eer
+    - ap
+
+# Logging configuration
+logging:
+  log_dir: ./train/logs/d3
+  use_wandb: true
+  wandb_project: Gen_Deepfake_Benchmark
+  wandb_entity: null
+  wandb_name: d3_experiment
+  wandb_dir: ./train/wandb_logs/d3
+  log_metrics: [acc, auc, eer, ap]
+  log_predictions: true
+  log_misclassified: true
+  log_probabilities: true
+  frame_aggregation: mean
+
+# Checkpoint
+checkpoint:
+  save_best: true
+  best_metric: auc
+  resume: null
+
+# Hardware Configuration
+device:
+  cuda: true
+  gpu_ids: [0]
+  num_workers: 0
+  pin_memory: true
+
+# Reproducibility
+seed: 1024
+deterministic: true
+
+# Debug Mode
+debug:
+  enabled: false
+  max_batches: 5

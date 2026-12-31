@@ -1,0 +1,145 @@
+# Preprocessing Configuration for Deepfake Detection Benchmark
+
+preprocess:
+  # Dataset configuration
+  dataset_name:
+    default: 'wild_deepfake'
+    options: ['FaceForensics++', 'ff_c23', 'FaceShifter', 'DeepFakeDetection', 'Celeb-DF-v1', 'Celeb-DF-v2', 'celeb_df_v2', 'WildDeepfake', 'wild_deepfake', 'DFDCP', 'dfdc_10', 'UADFV', 'uadfv']
+    description: 'Name of the dataset to preprocess. DFDCP supports mask generation and optional landmark regeneration.'
+
+  dataset_root_path:
+    default: '/home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/datasets'
+    description: 'Root path where the dataset is located.'
+
+  # Compression level
+  comp:
+    default: 'c23'
+    options: ['c0', 'c23', 'c40']
+    description: 'Compression level (c0: raw, c23: light compression, c40: heavy compression)'
+
+  # Frame extraction mode
+  mode:
+    default: 'fixed_stride'
+    options: ['fixed_num_frames', 'fixed_stride']
+    description: 'Mode for extracting frames from videos'
+
+  # Number of frames to extract (used when mode is 'fixed_num_frames')
+  num_frames:
+    default: 32
+    description: 'Number of frames to extract from each video'
+
+  # Stride between frames (used when mode is 'fixed_stride')
+  stride:
+    default: 10
+    description: 'Number of frames to skip between extractions'
+
+  # Face detection and alignment parameters
+  face_detection:
+    min_detection_confidence:
+      default: 0.5
+      description: 'Minimum confidence for face detection (0.0-1.0)'
+
+    output_size:
+      default: 256
+      description: 'Output size for aligned face images (width and height)'
+
+    scale:
+      default: 1.1
+      description: 'Scale factor for face cropping (>1.0 includes more background context). Recommended: 1.1-1.5'
+
+  # Processing parameters
+  processing:
+    num_workers:
+      default: 1
+      description: 'Number of parallel workers for processing (set to 0 for auto-detect based on CPU cores)'
+
+    log_dir:
+      default: '/home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/preprocessing/logs'
+      description: 'Directory to save log files'
+
+    visualization:
+      default: false
+      description: 'Whether to save visualization images for debugging'
+
+    auto_clean_output:
+      default: true
+      description: 'Automatically clean existing output directories without prompting (WARNING: This will delete existing data!)'
+
+  # Data processing selection (choose what to process in this run)
+  process_targets:
+    process_frames:
+      default: false
+      description: 'Whether to process original video frames'
+
+    process_masks:
+      default: true
+      description: 'Whether to process mask images (only for fake videos, uses same transformation as frames)'
+
+    process_landmarks:
+      default: true
+      description: 'Whether to save 81-point facial landmarks (.npy files) during preprocessing'
+
+# Rearrange Configuration (after frame extraction)
+rearrange:
+  # Dataset configuration
+  dataset_name:
+    default: 'wild_deepfake'
+    options: ['FaceForensics++', 'ff_c23', 'FaceShifter', 'DeepFakeDetection', 'Celeb-DF-v1', 'Celeb-DF-v2', 'celeb_df_v2', 'WildDeepfake', 'wild_deepfake', 'DFDCP', 'dfdc_10', 'UADFV', 'uadfv',
+              'GenVideo-SEINE', 'SEINE', 'GenVideo-SVD', 'svd_img2vid_xt', 'GenVideo-ZeroScope', 
+              'DeepAction-CogVideoX5B', 'DeepAction-StableDiffusion', 'DeepAction-Veo', 'Open-Sora-Dataset', 'pika']
+    description: 'Name of the dataset to rearrange. Must match the preprocessed dataset.'
+
+  dataset_root_path:
+    default: '/home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/datasets'
+    description: 'Root path where the processed dataset is located. Must match dataset location.'
+
+  # Output configuration
+  output_file_path:
+    default: '/home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/preprocessing/dataset_json'
+    description: 'Directory to save the generated JSON files'
+
+  # Compression level to process (only for traditional datasets)
+  comp:
+    default: 'c23'
+    options: ['c0', 'c23', 'c40']
+    description: 'Compression level to rearrange (Note: script will automatically detect all manipulation methods in the dataset). For GenVideo/DeepAction datasets, split ratios are fixed at 0.7/0.15/0.15 (train/val/test)'
+
+
+# Preprocessing Configuration for GenVideo and DeepAction datasets
+preprocess_genvideo_deepaction:
+  # Dataset configuration
+  dataset_name:
+    default: 'svd_img2vid_xt'
+    options: ['GenVideo-SEINE', 'SEINE', 'GenVideo-SVD', 'svd_img2vid_xt', 'GenVideo-ZeroScope', 
+              'DeepAction-CogVideoX5B', 'DeepAction-StableDiffusion', 'DeepAction-Veo', 'Open-Sora-Dataset', 'pika']
+    description: 'Name of the dataset to preprocess. Format: DatasetFamily-Method'
+
+  dataset_root_path:
+    default: '/home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/datasets'
+    description: 'Root path where GenVideo and DeepAction datasets are located'
+
+  # Frame extraction mode
+  mode:
+    default: 'fixed_num_frames'
+    options: ['fixed_num_frames', 'fixed_stride']
+    description: 'Mode for extracting frames from videos'
+
+  # Number of frames to extract (used when mode is 'fixed_num_frames')
+  num_frames:
+    default: 30
+    description: 'Number of frames to extract from each video'
+
+  # Stride between frames (used when mode is 'fixed_stride')
+  stride:
+    default: 10
+    description: 'Number of frames to skip between extractions'
+
+  # Processing parameters
+  processing:
+    log_dir:
+      default: '/home/tempadmin2/Desktop/CV/Advanced Topics in Computer Vision/DeepfakeImpact_Stage/preprocessing/logs'
+      description: 'Directory to save log files'
+
+    auto_clean_output:
+      default: false
+      description: '[DEPRECATED] This parameter is no longer used. Script now supports auto-resume from interruptions.'

@@ -1,0 +1,173 @@
+# ========================================
+# XceptionNet Configuration for Gen_Deepfake Benchmark
+# ========================================
+
+# Basic Information
+method: xceptionnet
+task_type: deepfake  # Options: 'deepfake', 'ai_generated', 'both'
+level: frame # Options: 'frame', 'video'
+
+# Model Architecture
+model:
+  name: Xception
+  num_classes: 2
+  mode: original  # Options: 'original', 'shallow_xception', 'adjust_channel'
+  inc: 3  # Input channels
+  dropout: false  # Whether to use dropout in classifier
+  pretrained: ./train/backbone/pretrained/xception-b5690688.pth  # Path to ImageNet pretrained weights (e.g., ./train/backbone/pretrained/xception-b5690688.pth)
+
+# Dataset Configuration
+dataset:
+  # Available datasets (name -> fake methods | real):
+  #   FaceForensics++   : FF-DF, FF-F2F, FF-FS, FF-NT | FF-real
+  #   Celeb-DF-v2       : CelebDF-fake | CelebDF-real, CelebDF-YouTube
+  #   DFDCP             : DFDCP-A-fake, DFDCP-B-fake | DFDCP-real
+  #   UADFV             : UADFV-fake | UADFV-real
+  #   WildDeepfake      : WildDF-fake | WildDF-real
+  # Multi-dataset training example:
+  #   name: [FaceForensics++, DFDCP]
+  #   manipulation_methods:
+  #     - [FF-DF, FF-F2F, FF-FS, FF-NT]
+  #     - [DFDCP-A-fake, DFDCP-B-fake]
+  # Cross-domain test: python train/test.py --config <cfg> --checkpoint <ckpt> --no-wandb
+  name: FaceForensics++
+  manipulation_methods:
+    - FF-DF
+    - FF-F2F
+    - FF-FS
+    - FF-NT
+  
+  json_path: ./preprocessing/dataset_json
+  
+  # Auto-detect and load real videos by checking label field in JSON
+  include_real: true
+  
+  # Training set size limit (only applies to train split, not val/test)
+  # Limits maximum number of videos per label (real/fake) in training set
+  # Set to null to disable limit
+  max_train_videos_per_label: 3000
+  
+  # Frame sampling parameters
+  num_frames: 32  # Number of frames to sample from each video
+  
+  # Image preprocessing
+  resolution: 256  # Input image size
+
+# Data augmentation configuration
+data_augmentation:
+  # Use method-specific augmentation (XceptionNet's original augmentation pipeline from reference implementation)
+  # If set to false, will use CommonTransform (simple HorizontalFlip augmentation)
+  use_method_specific: true
+  
+  # XceptionNet augmentation parameters (used when use_method_specific=true):
+  # - HorizontalFlip (p=0.5)
+  # - Rotate (p=0.0, disabled by default)
+  # - GaussianBlur (p=0.5, blur_limit=[3,7])
+  # - IsotropicResize (max_side=resolution, 3 interpolation variants)
+  # - OneOf: RandomBrightnessContrast / FancyPCA / HueSaturationValue (p=0.5)
+  # - ImageCompression (p=0.5, quality 40-100)
+  flip_prob: 0.5
+  rotate_prob: 0.0
+  rotate_limit: [-10, 10]
+  blur_prob: 0.5
+  blur_limit: [3, 7]
+  brightness_prob: 0.5
+  brightness_limit: [-0.1, 0.1]
+  contrast_limit: [-0.1, 0.1]
+  quality_lower: 40
+  quality_upper: 100
+
+# Normalization
+normalize:
+  mean: [0.5, 0.5, 0.5]
+  std: [0.5, 0.5, 0.5]
+
+# Training Configuration
+training:
+  batch_size: 32
+  num_epochs: 10
+  start_epoch: 0
+  
+  # Gradient accumulation
+  accumulation_steps: 1
+  
+  # Optimizer
+  optimizer:
+    type: adam
+    lr: 0.0002
+    betas: [0.9, 0.999]
+    eps: 1e-8
+    weight_decay: 0.0005
+    amsgrad: false
+  
+  # Learning rate scheduler
+  scheduler:
+    type: null  # Options: 'step', 'cosine', 'polynomial', null
+  
+  # Warmup
+  use_warmup: false
+  warmup_epochs: 0
+  
+  # Checkpoint saving
+  save_epoch: 1
+  save_ckpt: true
+
+# Loss Function
+loss:
+  type: cross_entropy
+  label_smoothing: 0.0
+
+# Evaluation Configuration
+evaluation:
+  batch_size: 32
+  
+  # Metrics to compute
+  metrics:
+    - acc      # Accuracy
+    - auc      # Area Under ROC Curve
+    - eer      # Equal Error Rate
+    - ap       # Average Precision
+
+# Logging configuration
+logging:
+  log_dir: ./train/logs/xceptionnet
+  use_wandb: true
+  wandb_project: Gen_Deepfake_Benchmark
+  wandb_entity: null  # Set to your wandb username/team
+  wandb_name: xceptionnet_experiment
+  wandb_dir: ./train/wandb_logs/xceptionnet
+  
+  # Metrics to log
+  log_metrics:
+    - acc
+    - auc
+    - eer
+    - ap
+  
+  # Whether to log prediction details
+  log_predictions: true
+  log_misclassified: true  # Log misclassified samples
+  log_probabilities: true  # Log prediction probabilities
+  frame_aggregation: mean  # Aggregation for video-level metrics (mean of frame predictions)
+
+# Checkpoint
+checkpoint:
+  save_best: true  # Save best model based on metric
+  best_metric: auc  # Metric to determine best model
+  resume: null  # Path to checkpoint to resume from
+
+# Hardware Configuration
+device:
+  cuda: true
+  gpu_ids: [0]
+  num_workers: 0
+  pin_memory: true
+
+# Reproducibility
+seed: 1024
+deterministic: true
+
+# Debug Mode
+debug:
+  enabled: false
+  max_batches: 10  # Only process N batches in debug mode

@@ -1,0 +1,151 @@
+# ========================================
+# LocalR (LRL) Configuration for Gen_Deepfake Benchmark
+# ========================================
+
+# Basic Information
+method: localr
+task_type: deepfake  # Options: 'deepfake', 'ai_generated', 'both'
+level: frame  # LRL is a frame-level method
+
+# Model Architecture
+model:
+  name: LocalRModel
+  num_classes: 2
+  inc: 3  # Input channels (RGB)
+  dropout: 0.3
+  mode: Original  # EfficientNet mode
+  pretrained: auto
+
+# Dataset Configuration
+dataset:
+  # Available datasets (name -> fake methods | real):
+  #   FaceForensics++   : FF-DF, FF-F2F, FF-FS, FF-NT | FF-real
+  #   Celeb-DF-v2       : CelebDF-fake | CelebDF-real, CelebDF-YouTube
+  #   DFDCP             : DFDCP-A-fake, DFDCP-B-fake | DFDCP-real
+  #   UADFV             : UADFV-fake | UADFV-real
+  #   WildDeepfake      : WildDF-fake | WildDF-real
+  # Multi-dataset training example:
+  #   name: [FaceForensics++, DFDCP]
+  #   manipulation_methods:
+  #     - [FF-DF, FF-F2F, FF-FS, FF-NT]
+  #     - [DFDCP-A-fake, DFDCP-B-fake]
+  # Cross-domain test: python train/test.py --config <cfg> --checkpoint <ckpt> --no-wandb
+  name: FaceForensics++
+  manipulation_methods:
+    - FF-DF
+    - FF-F2F
+    - FF-FS
+    - FF-NT
+  
+  json_path: ./preprocessing/dataset_json
+  
+  include_real: true
+  
+  max_train_videos_per_label: 3000
+  
+  num_frames: 8  # Number of frames to sample from each video
+  
+  resolution: 256  # Input image size
+
+# Data augmentation configuration
+data_augmentation:
+  use_method_specific: false  # Use common transform
+  flip_prob: 0.5
+  rotate_prob: 0.5
+  rotate_limit: [-10, 10]
+  blur_prob: 0.5
+  blur_limit: [3, 7]
+  brightness_prob: 0.5
+  brightness_limit: [-0.1, 0.1]
+  contrast_limit: [-0.1, 0.1]
+  quality_lower: 40
+  quality_upper: 100
+
+# Normalization
+normalize:
+  mean: [0.5, 0.5, 0.5]
+  std: [0.5, 0.5, 0.5]
+
+# Training Configuration
+training:
+  batch_size: 8
+  num_epochs: 2
+  start_epoch: 0
+  
+  accumulation_steps: 4
+  
+  optimizer:
+    type: adam
+    lr: 0.0002
+    betas: [0.9, 0.999]
+    eps: 1e-8
+    weight_decay: 0.0005
+    amsgrad: false
+  
+  scheduler:
+    type: step
+    step_size: 5
+    gamma: 0.5
+  
+  use_warmup: false
+  warmup_epochs: 0
+  
+  save_epoch: 1
+  save_ckpt: true
+
+# Loss Function
+loss:
+  type: cross_entropy
+  label_smoothing: 0.0
+
+# Evaluation Configuration
+evaluation:
+  batch_size: 16
+  
+  metrics:
+    - acc
+    - auc
+    - eer
+    - ap
+
+# Logging configuration
+logging:
+  log_dir: ./train/logs/localr
+  use_wandb: true
+  wandb_project: Gen_Deepfake_Benchmark
+  wandb_entity: null
+  wandb_name: localr_experiment
+  wandb_dir: ./train/wandb_logs/localr
+  
+  log_metrics:
+    - acc
+    - auc
+    - eer
+    - ap
+  
+  log_predictions: true
+  log_misclassified: true
+  log_probabilities: true
+  frame_aggregation: mean
+
+# Checkpoint
+checkpoint:
+  save_best: true
+  best_metric: auc
+  resume: null
+
+# Hardware Configuration
+device:
+  cuda: true
+  gpu_ids: [0]
+  num_workers: 0
+  pin_memory: true
+
+# Reproducibility
+seed: 1024
+deterministic: true
+
+# Debug Mode
+debug:
+  enabled: false
+  max_batches: 10

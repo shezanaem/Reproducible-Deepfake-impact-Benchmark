@@ -1,0 +1,178 @@
+# DCL (Dual Contrastive Learning) Configuration
+# Reference: Dual Contrastive Learning for Face Forgery Detection, AAAI2022
+
+# Method information
+method: dcl
+level: frame  # DCL is a frame-level method
+return_pair: true  # DCL requires paired images
+
+# Model configuration
+model:
+  # Backbone encoder from timm library
+  # Common options:
+  #   - tf_efficientnet_b4_ns (default, EfficientNet-B4 with NoisyStudent)
+  #   - efficientnet_b0 (lightweight, faster)
+  #   - efficientnet_b7 (larger, more accurate)
+  #   - resnet50 (classic ResNet)
+  #   - xception (Xception architecture)
+  #   - convnext_base (modern ConvNeXt)
+  # See https://github.com/huggingface/pytorch-image-models for full list
+  encoder: tf_efficientnet_b4_ns
+  
+  num_classes: 2
+  drop_rate: 0.2
+  pretrained: true  # Use ImageNet pretrained weights
+  feature_dim: 100  # Feature dimension for contrastive learning (should match feature_map spatial size: 10x10=100)
+  queue_size: 65536  # Queue size for MoCo
+  momentum: 0.999  # Momentum for updating key encoder
+  temperature: 0.07  # Temperature for contrastive loss
+  hard_threshold: 5  # Threshold for hard sample selection
+
+# Dataset configuration
+dataset:
+  # Available datasets (name -> fake methods | real):
+  #   FaceForensics++   : FF-DF, FF-F2F, FF-FS, FF-NT | FF-real
+  #   Celeb-DF-v2       : CelebDF-fake | CelebDF-real, CelebDF-YouTube
+  #   DFDCP             : DFDCP-A-fake, DFDCP-B-fake | DFDCP-real
+  #   UADFV             : UADFV-fake | UADFV-real
+  #   WildDeepfake      : WildDF-fake | WildDF-real
+  # Multi-dataset training example:
+  #   name: [FaceForensics++, DFDCP]
+  #   manipulation_methods:
+  #     - [FF-DF, FF-F2F, FF-FS, FF-NT]
+  #     - [DFDCP-A-fake, DFDCP-B-fake]
+  # Cross-domain test: python train/test.py --config <cfg> --checkpoint <ckpt> --no-wandb
+  name: FaceForensics++
+  json_path: ./preprocessing/dataset_json
+  
+  # Manipulation methods (fake videos to train on)
+  # Change these when switching datasets - see comments above for each dataset's methods
+  manipulation_methods:
+    - FF-DF
+    - FF-F2F
+    - FF-FS
+    - FF-NT
+  
+  # Auto-detect and load real videos by checking label field in JSON
+  include_real: true
+  resolution: 299  # Must match preprocessing resolution (299 for EfficientNet-B4 to get 10x10 feature map)
+  
+  # Training set size limit (only applies to train split, not val/test)
+  # Limits maximum number of videos per label (real/fake) in training set
+  # Set to null to disable limit
+  max_train_videos_per_label: 3000  # Example: 100 to limit to 100 real + 100 fake videos
+  
+  # DCL sampling strategy: uniform sampling across frames
+  # Original DCL uses num_frames to uniformly sample from each video
+  # Example: num_frames=30 means sample 30 frames uniformly from the video
+  num_frames: 30  # Number of frames to sample per video
+  
+  # Alternative: explicit sampling configuration (recommended for clarity)
+  # sampling:
+  #   num_frames: 30  # Uniformly sample 30 frames from each video
+
+# Data augmentation configuration
+data_augmentation:
+  # Use method-specific augmentation (DCL's original augmentation pipeline)
+  # If set to false, will use CommonTransform (simple HorizontalFlip augmentation)
+  use_method_specific: true
+  
+  # DCL-specific augmentation parameters
+  pair: true  # Enable (q, k) pair generation for contrastive learning
+  diff_frame: 0.5  # Probability of using different frame from same video (Frame shift)
+  srm: 0.5  # Probability of applying SRM filter (High-frequency enhancement)
+  random_patch: 3  # Grid size for RandomPatch (3x3=9 patches), 0 to disable
+  
+  # Mask parameters for intra-instance contrastive loss
+  has_mask: true  # Enable mask loading (set to true to use intra-instance loss)
+  mask_size: 10  # Final mask size for loss computation (default: 10x10)
+  
+  # Dataset balancing (official DCL behavior)
+  # When balance=true, ensures equal number of real and fake samples in training set
+  # by downsampling the majority class. This prevents batch imbalance issues.
+  balance: true  # Enable dataset-level balancing (recommended for DCL)
+  
+  # Note: DCL's standard augmentation is hardcoded in DCLTransform class:
+  # - Rotation (±30°)
+  # - Coarse Dropout (cutout)
+  # - Random Resized Crop
+  # - Horizontal Flip
+  # - ToGray
+  # - Gaussian Noise
+  # - Color Jitter (one of: brightness/contrast, FancyPCA, HSV)
+  # - Gaussian Blur
+
+# Normalization
+normalize:
+  mean: [0.5, 0.5, 0.5]
+  std: [0.5, 0.5, 0.5]
+
+# Loss configuration
+loss:
+  type: dcl  # Use DCL loss combining CE and MoCo
+
+# Training configuration
+training:
+  # DCL uses dual encoders (q/k) and is memory intensive on EfficientNet-B4.
+  # Keep a conservative default batch size to avoid CUDA OOM/CUBLAS errors.
+  batch_size: 12
+  num_epochs: 1
+  warmup_epochs: 2  # Don't use MoCo loss in first 2 epochs
+  accumulation_steps: 2
+  
+  # Optimizer
+  optimizer:
+    type: adam
+    lr: 0.0002
+    betas: [0.9, 0.999]
+    eps: 1e-8
+    weight_decay: 0.0005
+  
+  # Learning rate scheduler
+  scheduler:
+    type: step
+    step_size: 10
+    gamma: 0.5
+  
+  # Checkpoint saving
+  save_epoch: 1
+  save_ckpt: true
+
+# Evaluation configuration
+evaluation:
+  batch_size: 16
+  
+  # For frame-level methods, aggregate to video-level in test
+  video_level_test: false
+  aggregation_method: majority_vote  # 'majority_vote' or 'average_prob'
+
+# Logging configuration
+logging:
+  log_dir: ./train/logs/dcl
+  use_wandb: true
+  wandb_project: Gen_Deepfake_Benchmark
+  wandb_entity: null  # Set to your wandb username/team
+  wandb_name: dcl_experiment
+  wandb_dir: ./train/wandb_logs/dcl
+  
+  # Metrics to log
+  log_metrics:
+    - acc
+    - auc
+    - eer
+    - ap
+  
+  # Whether to log prediction details
+  log_predictions: true
+  log_misclassified: true  # Log misclassified samples
+  log_probabilities: true  # Log prediction probabilities
+
+# Device configuration
+device:
+  cuda: true
+  gpu_id: 0
+  num_workers: 0
+  pin_memory: true
+
+# Random seed
+seed: 42

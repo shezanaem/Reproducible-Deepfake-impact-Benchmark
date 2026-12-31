@@ -1,0 +1,9 @@
+dataset,split,real,fake
+Celeb-DF,pool,700,700
+Celeb-DF,test,178,340
+DFDC,pool,599,598
+DFDC,test,599,598
+FF++,test,140,560
+FF++,train,720,2880
+FF++,val,140,560
+Wild-DF,test,30,30

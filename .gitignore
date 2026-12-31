@@ -1,0 +1,17 @@
+# datasets, face crops and model weights: too large for GitHub and not ours to redistribute
+DeepfakeImpact_Stage/datasets/
+final_mymethodology_outputs/faces/
+final_mymethodology_outputs/faces32/
+*.pth
+*.pt
+*.bin
+*.safetensors
+DeepfakeImpact_Stage/train/backbone/pretrained/
+# temporary files
+__pycache__/
+*.pyc
+*.tmp
+.ipynb_checkpoints/
+wandb/
+wandb_logs/
+.auto_push.lock

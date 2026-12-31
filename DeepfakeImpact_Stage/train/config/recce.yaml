@@ -1,0 +1,167 @@
+# ========================================
+# RECCE Configuration for Gen_Deepfake Benchmark
+# ========================================
+
+# Basic Information
+method: recce
+task_type: deepfake  # Options: 'deepfake', 'ai_generated', 'both'
+level: frame # Options: 'frame', 'video'
+
+# Model Architecture
+model:
+  name: Recce
+  num_classes: 2
+  drop_rate: 0.2  # Dropout rate used in Recce model
+  pretrained: ./train/backbone/pretrained/xception-b5690688.pth  # Path to pretrained xception weights, or null to use timm default pretrained weights
+
+# Dataset Configuration
+dataset:
+  # Available datasets (name -> fake methods | real):
+  #   FaceForensics++   : FF-DF, FF-F2F, FF-FS, FF-NT | FF-real
+  #   Celeb-DF-v2       : CelebDF-fake | CelebDF-real, CelebDF-YouTube
+  #   DFDCP             : DFDCP-A-fake, DFDCP-B-fake | DFDCP-real
+  #   UADFV             : UADFV-fake | UADFV-real
+  #   WildDeepfake      : WildDF-fake | WildDF-real
+  # Multi-dataset training example:
+  #   name: [FaceForensics++, DFDCP]
+  #   manipulation_methods:
+  #     - [FF-DF, FF-F2F, FF-FS, FF-NT]
+  #     - [DFDCP-A-fake, DFDCP-B-fake]
+  # Cross-domain test: python train/test.py --config <cfg> --checkpoint <ckpt> --no-wandb
+  name: FaceForensics++
+  manipulation_methods:
+    - FF-DF
+    - FF-F2F
+    - FF-FS
+    - FF-NT
+  
+  json_path: ./preprocessing/dataset_json
+  
+  # Auto-detect and load real videos by checking label field in JSON
+  include_real: true
+  
+  # Training set size limit (only applies to train split, not val/test)
+  # Limits maximum number of videos per label (real/fake) in training set
+  # Set to null to disable limit
+  max_train_videos_per_label: 3000
+  
+  # Frame sampling parameters
+  num_frames: 32  # Number of frames to sample from each video
+  
+  # Image preprocessing
+  resolution: 256  # Input image size
+
+# Data augmentation configuration
+data_augmentation:
+  # Use method-specific augmentation (RECCE's original augmentation pipeline)
+  # If set to false, will use CommonTransform (simple HorizontalFlip augmentation)
+  use_method_specific: true
+  
+  # RECCE augmentation parameters (used when use_method_specific=true):
+  # Note: Original RECCE ,
+  # meaning only resize + normalize is applied. When enabled, the following are used:
+  flip_prob: 0.5
+  rotate_prob: 0.5
+  rotate_limit: [-10, 10]
+  blur_prob: 0.5
+  blur_limit: [3, 7]
+  brightness_prob: 0.5
+  brightness_limit: [-0.1, 0.1]
+  contrast_limit: [-0.1, 0.1]
+  quality_lower: 40
+  quality_upper: 100
+
+# Normalization
+normalize:
+  mean: [0.5, 0.5, 0.5]
+  std: [0.5, 0.5, 0.5]
+
+# Training Configuration
+training:
+  batch_size: 16
+  num_epochs: 2
+  start_epoch: 0
+  
+  # Gradient accumulation
+  accumulation_steps: 1
+  
+  # Optimizer
+  optimizer:
+    type: adam
+    lr: 0.0002
+    betas: [0.9, 0.999]
+    eps: 1e-8
+    weight_decay: 0.0005
+    amsgrad: false
+  
+  # Learning rate scheduler
+  scheduler:
+    type: null  # Options: 'step', 'cosine', 'polynomial', null
+  
+  # Warmup
+  use_warmup: false
+  warmup_epochs: 0
+  
+  # Checkpoint saving
+  save_epoch: 1
+  save_ckpt: true
+
+# Loss Function
+loss:
+  type: cross_entropy
+  label_smoothing: 0.0
+
+# Evaluation Configuration
+evaluation:
+  batch_size: 32
+  
+  # Metrics to compute
+  metrics:
+    - acc      # Accuracy
+    - auc      # Area Under ROC Curve
+    - eer      # Equal Error Rate
+    - ap       # Average Precision
+
+# Logging configuration
+logging:
+  log_dir: ./train/logs/recce
+  use_wandb: true
+  wandb_project: Gen_Deepfake_Benchmark
+  wandb_entity: null  # Set to your wandb username/team
+  wandb_name: recce_experiment
+  wandb_dir: ./train/wandb_logs/recce
+  
+  # Metrics to log
+  log_metrics:
+    - acc
+    - auc
+    - eer
+    - ap
+  
+  # Whether to log prediction details
+  log_predictions: true
+  log_misclassified: true  # Log misclassified samples
+  log_probabilities: true  # Log prediction probabilities
+  frame_aggregation: mean  # Aggregation for video-level metrics (mean of frame predictions)
+
+# Checkpoint
+checkpoint:
+  save_best: true  # Save best model based on metric
+  best_metric: auc  # Metric to determine best model
+  resume: null  # Path to checkpoint to resume from
+
+# Hardware Configuration
+device:
+  cuda: true
+  gpu_ids: [0]
+  num_workers: 0
+  pin_memory: true
+
+# Reproducibility
+seed: 1024
+deterministic: true
+
+# Debug Mode
+debug:
+  enabled: true
+  max_batches: 10  # Only process N batches in debug mode

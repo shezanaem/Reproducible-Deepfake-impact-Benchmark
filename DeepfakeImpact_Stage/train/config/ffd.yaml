@@ -1,0 +1,186 @@
+# ========================================
+# FFD Configuration for Gen_Deepfake Benchmark
+# ========================================
+# Reference: On the Detection of Digital Face Manipulation (CVPR 2020)
+# Paper: https://arxiv.org/abs/1910.01717
+
+# Basic Information
+method: ffd
+task_type: deepfake  # Options: 'deepfake', 'ai_generated', 'both'
+level: frame  # Options: 'frame', 'video' - FFD is a frame-level method
+
+# Model Architecture
+model:
+  name: FFD
+  num_classes: 2
+  backbone_name: xception
+  # Attention map type: 'none', 'reg', 'tmp', 'pca_tmp'
+  # 'none': No attention map (basic classification)
+  # 'reg': Regression-based attention map (recommended, most stable)
+  # 'tmp': Template-based attention map (requires templates)
+  # 'pca_tmp': PCA template-based attention map (requires templates)
+  maptype: reg
+  # Pretrained Xception weights path (relative to project root)
+  pretrained: ./train/backbone/pretrained/xception-b5690688.pth
+
+# Backbone Configuration (for Xception)
+backbone_config:
+  mode: original  # 'original' or 'shallow_xception'
+  num_classes: 2
+  inc: 3  # Input channels
+  dropout: false
+
+# Dataset Configuration
+dataset:
+  # Available datasets (name -> fake methods | real):
+  #   FaceForensics++   : FF-DF, FF-F2F, FF-FS, FF-NT | FF-real
+  #   Celeb-DF-v2       : CelebDF-fake | CelebDF-real, CelebDF-YouTube
+  #   DFDCP             : DFDCP-A-fake, DFDCP-B-fake | DFDCP-real
+  #   UADFV             : UADFV-fake | UADFV-real
+  #   WildDeepfake      : WildDF-fake | WildDF-real
+  # Multi-dataset training example:
+  #   name: [FaceForensics++, DFDCP]
+  #   manipulation_methods:
+  #     - [FF-DF, FF-F2F, FF-FS, FF-NT]
+  #     - [DFDCP-A-fake, DFDCP-B-fake]
+  # Cross-domain test: python train/test.py --config <cfg> --checkpoint <ckpt> --no-wandb
+  name: FaceForensics++
+  manipulation_methods:
+    - FF-DF
+    - FF-F2F
+    - FF-FS
+    - FF-NT
+  
+  json_path: ./preprocessing/dataset_json
+  
+  # Auto-detect and load real videos by checking label field in JSON
+  include_real: true
+  
+  # Training set size limit
+  max_train_videos_per_label: 3000
+  
+  # Frame sampling parameters
+  num_frames: 32  # Number of frames to sample per video
+  
+  # Image preprocessing
+  resolution: 256  # Input image size
+  
+  # Mask configuration (FFD can use attention mask supervision)
+  with_mask: false  # Set to true if mask GT is available and you want mask supervision
+
+# Data augmentation configuration
+data_augmentation:
+  # Use method-specific augmentation (FFD's original augmentation pipeline)
+  use_method_specific: false
+  
+  # FFD data augmentation parameters
+  flip_prob: 0.5
+  rotate_prob: 0.5
+  rotate_limit: [-10, 10]
+  blur_prob: 0.5
+  blur_limit: [3, 7]
+  brightness_prob: 0.5
+  brightness_limit: [-0.1, 0.1]
+  contrast_limit: [-0.1, 0.1]
+  quality_lower: 40
+  quality_upper: 100
+
+# Normalization
+normalize:
+  mean: [0.5, 0.5, 0.5]
+  std: [0.5, 0.5, 0.5]
+
+# Training Configuration
+training:
+  batch_size: 32
+  num_epochs: 5
+  start_epoch: 0
+  
+  # Gradient accumulation
+  accumulation_steps: 1
+  
+  # Optimizer
+  optimizer:
+    type: adam
+    lr: 0.0002
+    betas: [0.9, 0.999]
+    eps: 1e-8
+    weight_decay: 0.0005
+    amsgrad: false
+  
+  # Learning rate scheduler
+  scheduler:
+    type: null  # Options: 'step', 'cosine', 'polynomial', null
+    step_size: 5
+    gamma: 0.5
+  
+  # Warmup
+  use_warmup: false
+  warmup_epochs: 0
+  
+  # Checkpoint saving
+  save_epoch: 1
+  save_ckpt: true
+
+# Loss Function
+loss:
+  # Classification loss
+  cls_loss: cross_entropy
+  label_smoothing: 0.0
+  # Mask loss (only used when with_mask is true)
+  mask_loss: l1
+
+# Evaluation Configuration
+evaluation:
+  batch_size: 32
+  
+  # Metrics to compute
+  metrics:
+    - acc      # Accuracy
+    - auc      # Area Under ROC Curve
+    - eer      # Equal Error Rate
+    - ap       # Average Precision
+
+# Logging configuration
+logging:
+  log_dir: ./train/logs/ffd
+  use_wandb: false
+  wandb_project: Gen_Deepfake_Benchmark
+  wandb_entity: null
+  wandb_name: ffd_experiment
+  wandb_dir: ./train/wandb_logs/ffd
+  
+  # Metrics to log
+  log_metrics:
+    - acc
+    - auc
+    - eer
+    - ap
+  
+  # Whether to log prediction details
+  log_predictions: true
+  log_misclassified: true
+  log_probabilities: true
+  frame_aggregation: mean  # Aggregation for frame-level methods
+
+# Checkpoint
+checkpoint:
+  save_best: true
+  best_metric: auc
+  resume: null
+
+# Hardware Configuration
+device:
+  cuda: true
+  gpu_ids: [0]
+  num_workers: 2
+  pin_memory: true
+
+# Reproducibility
+seed: 1024
+deterministic: true
+
+# Debug Mode
+debug:
+  enabled: false
+  max_batches: 10
