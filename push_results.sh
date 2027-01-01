@@ -5,8 +5,9 @@ DST="/home/tempadmin2/Desktop/CV/Reproducible-Deepfake-impact-Benchmark"     # s
 export GIT_TERMINAL_PROMPT=0
 once() (
   flock -n 9 || exit 0                                   # another push is already running
+  # -u: never replace a newer file in the copy by an older one
   # nothing is ever deleted from the copy, so a result removed here by mistake stays saved
-  rsync -a --prune-empty-dirs --max-size=95m \
+  rsync -au --prune-empty-dirs --max-size=95m \
     --exclude='.git' --exclude='/DeepfakeImpact_Stage/datasets/' --exclude='faces/' --exclude='faces32/' --exclude='pretrained/' \
     --exclude='*.pth' --exclude='*.pt' --exclude='*.bin' --exclude='*.safetensors' --exclude='*.mp4' --exclude='*.zip' \
     --exclude='__pycache__/' --exclude='.ipynb_checkpoints/' --exclude='*.tmp' --exclude='wandb*/' "$SRC/" "$DST/" || echo "warning: some files were not copied"
