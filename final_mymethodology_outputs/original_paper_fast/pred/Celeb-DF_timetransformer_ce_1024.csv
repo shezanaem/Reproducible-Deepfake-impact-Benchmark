@@ -1,0 +1,1037 @@
+vid,method,label,p,test,selection
+Celeb-DF__Celeb-synthesis__id0_id16_0003,Celeb-synthesis,1,0.75635755,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id0_id16_0004,Celeb-synthesis,1,0.57182634,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id0_id16_0007,Celeb-synthesis,1,0.8568123,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id0_id1_0000,Celeb-synthesis,1,0.8951567,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id0_id1_0001,Celeb-synthesis,1,0.8250265,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id0_id1_0005,Celeb-synthesis,1,0.82104415,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id0_id21_0000,Celeb-synthesis,1,0.9184803,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id0_id26_0009,Celeb-synthesis,1,0.8795612,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id0_id3_0007,Celeb-synthesis,1,0.85096467,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id0_id6_0007,Celeb-synthesis,1,0.8697146,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id10_id11_0001,Celeb-synthesis,1,0.78133065,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id10_id11_0004,Celeb-synthesis,1,0.6951311,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id10_id12_0001,Celeb-synthesis,1,0.78727776,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id10_id12_0004,Celeb-synthesis,1,0.8327813,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id10_id13_0001,Celeb-synthesis,1,0.82275945,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id10_id13_0004,Celeb-synthesis,1,0.84645087,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id10_id13_0007,Celeb-synthesis,1,0.52542967,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id10_id7_0001,Celeb-synthesis,1,0.7826625,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id10_id7_0004,Celeb-synthesis,1,0.83169055,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id10_id7_0005,Celeb-synthesis,1,0.7217432,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id10_id7_0008,Celeb-synthesis,1,0.84286314,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id11_id7_0008,Celeb-synthesis,1,0.81640637,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id12_id10_0002,Celeb-synthesis,1,0.30445513,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id12_id10_0005,Celeb-synthesis,1,0.8489722,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id12_id7_0006,Celeb-synthesis,1,0.728362,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id13_id10_0005,Celeb-synthesis,1,0.7937462,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id13_id10_0008,Celeb-synthesis,1,0.7752647,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id13_id7_0000,Celeb-synthesis,1,0.35801628,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id13_id7_0012,Celeb-synthesis,1,0.4527174,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id0_0011,Celeb-synthesis,1,0.8548847,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id1_0011,Celeb-synthesis,1,0.76977324,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id20_0000,Celeb-synthesis,1,0.9407897,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id20_0006,Celeb-synthesis,1,0.9500415,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id20_0012,Celeb-synthesis,1,0.89552265,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id21_0002,Celeb-synthesis,1,0.94165415,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id23_0011,Celeb-synthesis,1,0.896614,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id28_0005,Celeb-synthesis,1,0.87536144,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id2_0001,Celeb-synthesis,1,0.9032942,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id2_0006,Celeb-synthesis,1,0.9462003,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id2_0011,Celeb-synthesis,1,0.91730267,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id3_0009,Celeb-synthesis,1,0.9026096,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id3_0010,Celeb-synthesis,1,0.9032942,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id3_0011,Celeb-synthesis,1,0.90665317,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id6_0001,Celeb-synthesis,1,0.8864204,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id16_id6_0011,Celeb-synthesis,1,0.8984105,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id0_0000,Celeb-synthesis,1,0.8958876,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id16_0000,Celeb-synthesis,1,0.8998277,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id16_0007,Celeb-synthesis,1,0.80069196,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id1_0000,Celeb-synthesis,1,0.8620035,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id21_0000,Celeb-synthesis,1,0.87321484,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id23_0000,Celeb-synthesis,1,0.8962514,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id23_0009,Celeb-synthesis,1,0.91730267,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id26_0006,Celeb-synthesis,1,0.8688268,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id28_0001,Celeb-synthesis,1,0.8025555,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id2_0000,Celeb-synthesis,1,0.8836382,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id2_0003,Celeb-synthesis,1,0.8679338,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id2_0007,Celeb-synthesis,1,0.8322367,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id31_0009,Celeb-synthesis,1,0.91964257,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id3_0000,Celeb-synthesis,1,0.8906752,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id3_0007,Celeb-synthesis,1,0.8449215,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id6_0000,Celeb-synthesis,1,0.89733595,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id17_id9_0000,Celeb-synthesis,1,0.8327813,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id19_id20_0000,Celeb-synthesis,1,0.9230392,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id19_id20_0004,Celeb-synthesis,1,0.9458012,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id19_id23_0001,Celeb-synthesis,1,0.9348725,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id0_0007,Celeb-synthesis,1,0.8836382,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id16_0004,Celeb-synthesis,1,0.9241418,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id16_0007,Celeb-synthesis,1,0.8587186,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id17_0007,Celeb-synthesis,1,0.87321484,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id20_0001,Celeb-synthesis,1,0.9130583,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id20_0002,Celeb-synthesis,1,0.8906752,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id23_0006,Celeb-synthesis,1,0.9353465,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id2_0002,Celeb-synthesis,1,0.8929365,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id2_0007,Celeb-synthesis,1,0.8824279,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id3_0002,Celeb-synthesis,1,0.87621135,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id3_0003,Celeb-synthesis,1,0.9142907,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id3_0006,Celeb-synthesis,1,0.92788786,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id3_0007,Celeb-synthesis,1,0.8674854,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id3_0009,Celeb-synthesis,1,0.78530854,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id4_0007,Celeb-synthesis,1,0.8596637,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id1_id9_0007,Celeb-synthesis,1,0.87831426,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id20_id0_0006,Celeb-synthesis,1,0.91789335,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id20_id19_0002,Celeb-synthesis,1,0.8610715,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id20_id1_0003,Celeb-synthesis,1,0.49865723,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id20_id1_0007,Celeb-synthesis,1,0.89733595,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id20_id31_0006,Celeb-synthesis,1,0.92892635,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id20_id31_0008,Celeb-synthesis,1,0.6897238,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id20_id37_0004,Celeb-synthesis,1,0.9219218,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id20_id9_0008,Celeb-synthesis,1,0.73411953,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id21_id19_0005,Celeb-synthesis,1,0.8933094,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id21_id19_0009,Celeb-synthesis,1,0.93439513,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id21_id20_0006,Celeb-synthesis,1,0.93439513,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id21_id28_0001,Celeb-synthesis,1,0.9012275,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id21_id28_0009,Celeb-synthesis,1,0.9284088,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id21_id2_0000,Celeb-synthesis,1,0.8987666,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id21_id2_0002,Celeb-synthesis,1,0.9309621,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id21_id3_0009,Celeb-synthesis,1,0.936285,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id21_id4_0002,Celeb-synthesis,1,0.9207897,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id21_id6_0005,Celeb-synthesis,1,0.87621135,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id21_id9_0008,Celeb-synthesis,1,0.89218736,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id22_id21_0005,Celeb-synthesis,1,0.8958876,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id22_id25_0001,Celeb-synthesis,1,0.8840393,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id22_id26_0005,Celeb-synthesis,1,0.6753365,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id22_id27_0001,Celeb-synthesis,1,0.84234506,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id22_id27_0005,Celeb-synthesis,1,0.8872046,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id22_id28_0006,Celeb-synthesis,1,0.7866228,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id23_id16_0003,Celeb-synthesis,1,0.85776806,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id23_id19_0000,Celeb-synthesis,1,0.9079672,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id23_id26_0003,Celeb-synthesis,1,0.754915,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id23_id2_0007,Celeb-synthesis,1,0.9309621,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id23_id35_0006,Celeb-synthesis,1,0.8987666,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id23_id35_0009,Celeb-synthesis,1,0.9184803,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id23_id3_0004,Celeb-synthesis,1,0.7704648,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id23_id3_0009,Celeb-synthesis,1,0.92788786,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id24_id19_0000,Celeb-synthesis,1,0.91367656,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id24_id20_0009,Celeb-synthesis,1,0.91730267,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id24_id21_0006,Celeb-synthesis,1,0.8736466,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id24_id26_0004,Celeb-synthesis,1,0.937669,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id24_id26_0009,Celeb-synthesis,1,0.92683524,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id25_id19_0002,Celeb-synthesis,1,0.8984105,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id25_id19_0008,Celeb-synthesis,1,0.94815457,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id25_id21_0005,Celeb-synthesis,1,0.91550726,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id25_id23_0010,Celeb-synthesis,1,0.8864204,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id25_id24_0003,Celeb-synthesis,1,0.86385167,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id25_id28_0003,Celeb-synthesis,1,0.82893884,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id25_id28_0010,Celeb-synthesis,1,0.77321637,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id26_id16_0001,Celeb-synthesis,1,0.7839885,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id26_id1_0002,Celeb-synthesis,1,0.88161486,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id26_id28_0002,Celeb-synthesis,1,0.89256257,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id26_id2_0005,Celeb-synthesis,1,0.64735246,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id26_id3_0002,Celeb-synthesis,1,0.8899121,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id27_id19_0001,Celeb-synthesis,1,0.9324533,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id27_id21_0002,Celeb-synthesis,1,0.85776806,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id27_id21_0008,Celeb-synthesis,1,0.908618,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id27_id22_0007,Celeb-synthesis,1,0.7659437,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id27_id23_0008,Celeb-synthesis,1,0.9273633,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id27_id24_0007,Celeb-synthesis,1,0.5544478,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id27_id25_0008,Celeb-synthesis,1,0.86838096,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id27_id26_0006,Celeb-synthesis,1,0.86613256,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id28_id0_0009,Celeb-synthesis,1,0.85776806,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id28_id20_0006,Celeb-synthesis,1,0.9073123,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id28_id20_0008,Celeb-synthesis,1,0.86703575,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id28_id21_0006,Celeb-synthesis,1,0.8868131,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id28_id26_0000,Celeb-synthesis,1,0.8891444,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id28_id35_0008,Celeb-synthesis,1,0.82893884,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id28_id3_0001,Celeb-synthesis,1,0.73829186,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id28_id3_0004,Celeb-synthesis,1,0.63973606,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id28_id4_0000,Celeb-synthesis,1,0.50781184,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id28_id4_0006,Celeb-synthesis,1,0.8543993,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id28_id6_0006,Celeb-synthesis,1,0.9124362,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id28_id9_0000,Celeb-synthesis,1,0.9241418,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id29_id30_0000,Celeb-synthesis,1,0.9334308,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id29_id30_0009,Celeb-synthesis,1,0.8558512,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id29_id32_0000,Celeb-synthesis,1,0.9105454,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id29_id32_0003,Celeb-synthesis,1,0.7078088,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id29_id35_0000,Celeb-synthesis,1,0.936285,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id29_id37_0005,Celeb-synthesis,1,0.87450653,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id29_id37_0008,Celeb-synthesis,1,0.88161486,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id29_id37_0009,Celeb-synthesis,1,0.89368117,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id29_id38_0008,Celeb-synthesis,1,0.85919183,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id2_id0_0002,Celeb-synthesis,1,0.9005298,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id2_id0_0008,Celeb-synthesis,1,0.90665317,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id2_id16_0004,Celeb-synthesis,1,0.9046505,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id2_id1_0004,Celeb-synthesis,1,0.8840393,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id2_id26_0001,Celeb-synthesis,1,0.7839885,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id2_id28_0003,Celeb-synthesis,1,0.8998277,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id2_id3_0008,Celeb-synthesis,1,0.8976953,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id2_id6_0002,Celeb-synthesis,1,0.89947516,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id2_id9_0008,Celeb-synthesis,1,0.83867973,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id20_0004,Celeb-synthesis,1,0.81815636,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id21_0002,Celeb-synthesis,1,0.89912134,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id21_0005,Celeb-synthesis,1,0.84645087,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id23_0002,Celeb-synthesis,1,0.9012275,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id23_0007,Celeb-synthesis,1,0.9309621,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id26_0004,Celeb-synthesis,1,0.6614857,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id26_0006,Celeb-synthesis,1,0.8484707,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id28_0000,Celeb-synthesis,1,0.8596637,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id28_0004,Celeb-synthesis,1,0.8587186,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id28_0006,Celeb-synthesis,1,0.8656789,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id32_0006,Celeb-synthesis,1,0.74054986,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id34_0003,Celeb-synthesis,1,0.8812066,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id35_0009,Celeb-synthesis,1,0.9324533,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id3_0002,Celeb-synthesis,1,0.86613256,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id3_0006,Celeb-synthesis,1,0.891055,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id4_0001,Celeb-synthesis,1,0.9124362,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id30_id6_0007,Celeb-synthesis,1,0.93195957,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id31_id16_0002,Celeb-synthesis,1,0.91490096,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id31_id2_0004,Celeb-synthesis,1,0.91367656,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id31_id30_0009,Celeb-synthesis,1,0.9252299,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id31_id33_0008,Celeb-synthesis,1,0.9079672,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id31_id33_0009,Celeb-synthesis,1,0.920218,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id32_id31_0006,Celeb-synthesis,1,0.6761924,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id32_id31_0008,Celeb-synthesis,1,0.88523525,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id32_id33_0002,Celeb-synthesis,1,0.87536144,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id32_id33_0004,Celeb-synthesis,1,0.7641884,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id33_id29_0004,Celeb-synthesis,1,0.70089483,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id33_id32_0006,Celeb-synthesis,1,0.8962514,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id33_id38_0001,Celeb-synthesis,1,0.937669,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id34_id29_0008,Celeb-synthesis,1,0.71701187,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id34_id32_0007,Celeb-synthesis,1,0.619241,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id34_id33_0002,Celeb-synthesis,1,0.9230392,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id34_id33_0005,Celeb-synthesis,1,0.86838096,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id35_id16_0004,Celeb-synthesis,1,0.9314625,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id35_id16_0007,Celeb-synthesis,1,0.87705624,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id35_id20_0007,Celeb-synthesis,1,0.8620035,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id35_id23_0007,Celeb-synthesis,1,0.87321484,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id35_id26_0003,Celeb-synthesis,1,0.93045825,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id35_id28_0006,Celeb-synthesis,1,0.8987666,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id35_id30_0006,Celeb-synthesis,1,0.882022,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id35_id31_0006,Celeb-synthesis,1,0.9407897,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id35_id31_0007,Celeb-synthesis,1,0.87914675,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id35_id31_0009,Celeb-synthesis,1,0.72564864,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id35_id32_0007,Celeb-synthesis,1,0.8524448,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id35_id34_0002,Celeb-synthesis,1,0.7162186,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id1_0002,Celeb-synthesis,1,0.86153823,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id21_0000,Celeb-synthesis,1,0.5720057,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id21_0005,Celeb-synthesis,1,0.85633236,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id28_0007,Celeb-synthesis,1,0.83169055,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id28_0008,Celeb-synthesis,1,0.8998277,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id29_0002,Celeb-synthesis,1,0.8701566,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id2_0009,Celeb-synthesis,1,0.8679338,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id31_0008,Celeb-synthesis,1,0.8844391,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id34_0008,Celeb-synthesis,1,0.8824279,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id35_0001,Celeb-synthesis,1,0.88161486,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id35_0005,Celeb-synthesis,1,0.89029425,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id38_0009,Celeb-synthesis,1,0.8633916,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id3_0004,Celeb-synthesis,1,0.891055,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id3_0006,Celeb-synthesis,1,0.89368117,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id37_id4_0000,Celeb-synthesis,1,0.8080672,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id38_id30_0006,Celeb-synthesis,1,0.92944044,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id38_id33_0005,Celeb-synthesis,1,0.91490096,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id38_id34_0003,Celeb-synthesis,1,0.8620035,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id38_id34_0004,Celeb-synthesis,1,0.91730267,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id39_id44_0000,Celeb-synthesis,1,0.8958876,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id39_id44_0008,Celeb-synthesis,1,0.7725307,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id39_id47_0004,Celeb-synthesis,1,0.7512834,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id3_id16_0001,Celeb-synthesis,1,0.86522406,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id3_id1_0001,Celeb-synthesis,1,0.78332627,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id3_id20_0008,Celeb-synthesis,1,0.9257686,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id3_id28_0001,Celeb-synthesis,1,0.76100606,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id3_id28_0002,Celeb-synthesis,1,0.8086723,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id3_id28_0009,Celeb-synthesis,1,0.94699025,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id3_id2_0001,Celeb-synthesis,1,0.7937462,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id3_id4_0001,Celeb-synthesis,1,0.77321637,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id3_id6_0001,Celeb-synthesis,1,0.8146434,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id3_id9_0001,Celeb-synthesis,1,0.7356416,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id3_id9_0003,Celeb-synthesis,1,0.920218,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id42_id40_0001,Celeb-synthesis,1,0.91367656,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id43_id39_0000,Celeb-synthesis,1,0.6118459,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id43_id40_0005,Celeb-synthesis,1,0.62406445,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id44_id41_0005,Celeb-synthesis,1,0.3768524,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id44_id42_0001,Celeb-synthesis,1,0.5970206,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id44_id45_0000,Celeb-synthesis,1,0.83867973,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id45_id39_0008,Celeb-synthesis,1,0.87321484,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id45_id47_0002,Celeb-synthesis,1,0.41644064,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id46_id39_0000,Celeb-synthesis,1,0.49102882,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id46_id41_0000,Celeb-synthesis,1,0.32167304,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id46_id45_0001,Celeb-synthesis,1,0.77321637,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id47_id43_0007,Celeb-synthesis,1,0.5053709,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id48_id41_0001,Celeb-synthesis,1,0.8998277,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id48_id45_0002,Celeb-synthesis,1,0.64556694,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id48_id47_0008,Celeb-synthesis,1,0.56559867,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id49_id52_0005,Celeb-synthesis,1,0.7879312,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id49_id52_0007,Celeb-synthesis,1,0.553727,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id0_0000,Celeb-synthesis,1,0.82782817,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id0_0001,Celeb-synthesis,1,0.74761593,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id0_0004,Celeb-synthesis,1,0.51061857,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id1_0002,Celeb-synthesis,1,0.7905303,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id1_0003,Celeb-synthesis,1,0.9235924,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id20_0000,Celeb-synthesis,1,0.82893884,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id20_0001,Celeb-synthesis,1,0.79117644,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id20_0008,Celeb-synthesis,1,0.91181,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id21_0004,Celeb-synthesis,1,0.5221413,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id21_0009,Celeb-synthesis,1,0.83548355,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id23_0006,Celeb-synthesis,1,0.9019207,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id26_0007,Celeb-synthesis,1,0.7745834,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id28_0006,Celeb-synthesis,1,0.8969756,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id2_0003,Celeb-synthesis,1,0.9329437,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id30_0000,Celeb-synthesis,1,0.8322367,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id37_0006,Celeb-synthesis,1,0.896614,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id6_0002,Celeb-synthesis,1,0.8311431,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id4_id6_0008,Celeb-synthesis,1,0.91490096,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id50_id49_0001,Celeb-synthesis,1,0.74945414,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id50_id53_0000,Celeb-synthesis,1,0.7592254,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id50_id56_0005,Celeb-synthesis,1,0.42763573,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id51_id50_0008,Celeb-synthesis,1,0.9167081,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id51_id57_0004,Celeb-synthesis,1,0.87321484,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id52_id50_0007,Celeb-synthesis,1,0.7329743,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id52_id58_0005,Celeb-synthesis,1,0.8697146,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id53_id52_0003,Celeb-synthesis,1,0.81757444,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id53_id57_0005,Celeb-synthesis,1,0.64243245,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id53_id58_0005,Celeb-synthesis,1,0.6043989,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id54_id49_0003,Celeb-synthesis,1,0.7975568,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id54_id56_0000,Celeb-synthesis,1,0.7718435,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id54_id56_0006,Celeb-synthesis,1,0.8244619,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id54_id58_0006,Celeb-synthesis,1,0.81873685,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id55_id57_0002,Celeb-synthesis,1,0.72564864,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id56_id51_0000,Celeb-synthesis,1,0.8311431,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id56_id54_0007,Celeb-synthesis,1,0.81047887,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id56_id55_0009,Celeb-synthesis,1,0.40721554,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id56_id57_0007,Celeb-synthesis,1,0.83004373,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id57_id51_0000,Celeb-synthesis,1,0.88602656,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id57_id53_0006,Celeb-synthesis,1,0.76629364,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id58_id57_0008,Celeb-synthesis,1,0.8238959,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id0_0005,Celeb-synthesis,1,0.9309621,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id16_0005,Celeb-synthesis,1,0.9142907,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id1_0005,Celeb-synthesis,1,0.9053223,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id1_0007,Celeb-synthesis,1,0.91730267,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id20_0007,Celeb-synthesis,1,0.9329437,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id21_0006,Celeb-synthesis,1,0.8449215,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id23_0001,Celeb-synthesis,1,0.87831426,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id23_0006,Celeb-synthesis,1,0.6796041,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id28_0002,Celeb-synthesis,1,0.9309621,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id2_0005,Celeb-synthesis,1,0.9329437,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id2_0008,Celeb-synthesis,1,0.9348725,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id3_0005,Celeb-synthesis,1,0.87831426,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id6_id9_0006,Celeb-synthesis,1,0.79692537,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id7_id10_0009,Celeb-synthesis,1,0.8543993,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id7_id11_0007,Celeb-synthesis,1,0.82104415,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id7_id11_0009,Celeb-synthesis,1,0.7595823,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id7_id13_0009,Celeb-synthesis,1,0.8250265,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id8_id0_0002,Celeb-synthesis,1,0.8899121,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id8_id3_0003,Celeb-synthesis,1,0.85729086,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id8_id5_0008,Celeb-synthesis,1,0.8255897,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id8_id6_0002,Celeb-synthesis,1,0.929951,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id0_0000,Celeb-synthesis,1,0.6139312,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id0_0006,Celeb-synthesis,1,0.79565805,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id16_0000,Celeb-synthesis,1,0.7752647,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id16_0007,Celeb-synthesis,1,0.7509182,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id1_0000,Celeb-synthesis,1,0.53400505,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id20_0002,Celeb-synthesis,1,0.9284088,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id23_0009,Celeb-synthesis,1,0.9130583,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id26_0000,Celeb-synthesis,1,0.6586371,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id2_0000,Celeb-synthesis,1,0.580471,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id2_0006,Celeb-synthesis,1,0.8524448,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id2_0008,Celeb-synthesis,1,0.46599495,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id3_0000,Celeb-synthesis,1,0.6050992,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id3_0009,Celeb-synthesis,1,0.8899121,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id6_0000,Celeb-synthesis,1,0.7122322,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id9_id6_0005,Celeb-synthesis,1,0.908618,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id0_0001,Celeb-real,0,0.575588,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id10_0001,Celeb-real,0,0.8333246,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id10_0007,Celeb-real,0,0.44803378,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id11_0006,Celeb-real,0,0.76838577,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id11_0008,Celeb-real,0,0.78464925,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id12_0000,Celeb-real,0,0.8238959,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id12_0005,Celeb-real,0,0.6649755,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id13_0004,Celeb-real,0,0.7352616,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id13_0011,Celeb-real,0,0.48925945,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id13_0013,Celeb-real,0,0.7690802,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id16_0007,Celeb-real,0,0.8370879,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id16_0010,Celeb-real,0,0.8524448,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id16_0011,Celeb-real,0,0.7937462,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id17_0000,Celeb-real,0,0.87578696,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id17_0002,Celeb-real,0,0.85776806,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id19_0005,Celeb-real,0,0.71701187,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id19_0007,Celeb-real,0,0.8193158,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id1_0001,Celeb-real,0,0.83601975,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id1_0006,Celeb-real,0,0.88483775,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id1_0007,Celeb-real,0,0.85195285,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id1_0008,Celeb-real,0,0.5250035,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id20_0008,Celeb-real,0,0.54447216,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id21_0006,Celeb-real,0,0.86613256,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id21_0009,Celeb-real,0,0.9073123,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id22_0000,Celeb-real,0,0.39012727,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id22_0009,Celeb-real,0,0.64400125,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id23_0001,Celeb-real,0,0.6943027,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id24_0009,Celeb-real,0,0.81699115,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id25_0010,Celeb-real,0,0.7053793,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id26_0008,Celeb-real,0,0.8098782,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id27_0008,Celeb-real,0,0.8333246,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id27_0009,Celeb-real,0,0.63928574,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id28_0004,Celeb-real,0,0.46461308,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id28_0007,Celeb-real,0,0.8370879,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id28_0009,Celeb-real,0,0.7442848,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id29_0008,Celeb-real,0,0.68763,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id29_0009,Celeb-real,0,0.77662295,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id2_0001,Celeb-real,0,0.7752647,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id2_0002,Celeb-real,0,0.7531037,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id2_0003,Celeb-real,0,0.7025301,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id2_0004,Celeb-real,0,0.8740772,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id2_0008,Celeb-real,0,0.88038635,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id30_0007,Celeb-real,0,0.9124362,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id31_0003,Celeb-real,0,0.77321637,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id31_0004,Celeb-real,0,0.8349459,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id31_0007,Celeb-real,0,0.8539127,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id32_0002,Celeb-real,0,0.79438496,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id32_0003,Celeb-real,0,0.7329743,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id32_0006,Celeb-real,0,0.5437038,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id32_0008,Celeb-real,0,0.8204694,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id33_0002,Celeb-real,0,0.81699115,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id33_0005,Celeb-real,0,0.8906752,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id33_0008,Celeb-real,0,0.728362,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id34_0006,Celeb-real,0,0.86293024,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id35_0000,Celeb-real,0,0.85776806,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id35_0003,Celeb-real,0,0.9230392,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id35_0008,Celeb-real,0,0.708616,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id36_0000,Celeb-real,0,0.8951567,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id36_0001,Celeb-real,0,0.6675812,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id36_0002,Celeb-real,0,0.8976953,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id36_0006,Celeb-real,0,0.90397453,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id36_0008,Celeb-real,0,0.7962924,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id37_0004,Celeb-real,0,0.7217432,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id37_0005,Celeb-real,0,0.80746067,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id37_0009,Celeb-real,0,0.84389514,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id39_0004,Celeb-real,0,0.7483523,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id39_0005,Celeb-real,0,0.68215036,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id3_0001,Celeb-real,0,0.6261242,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id3_0002,Celeb-real,0,0.6955449,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id3_0008,Celeb-real,0,0.83761996,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id40_0003,Celeb-real,0,0.39396778,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id40_0009,Celeb-real,0,0.6992544,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id42_0002,Celeb-real,0,0.44815457,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id43_0001,Celeb-real,0,0.5227504,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id43_0002,Celeb-real,0,0.5452555,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id43_0006,Celeb-real,0,0.8392076,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id44_0001,Celeb-real,0,0.35420966,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id44_0003,Celeb-real,0,0.6627965,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id45_0003,Celeb-real,0,0.5890074,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id46_0000,Celeb-real,0,0.25460163,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id48_0000,Celeb-real,0,0.5730812,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id48_0003,Celeb-real,0,0.6846858,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id49_0004,Celeb-real,0,0.42304087,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id4_0004,Celeb-real,0,0.33545968,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id50_0000,Celeb-real,0,0.4508127,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id50_0003,Celeb-real,0,0.43380156,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id50_0006,Celeb-real,0,0.7574357,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id51_0001,Celeb-real,0,0.50146484,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id51_0005,Celeb-real,0,0.6846858,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id51_0006,Celeb-real,0,0.7295198,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id52_0001,Celeb-real,0,0.78858316,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id52_0002,Celeb-real,0,0.48346546,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id53_0000,Celeb-real,0,0.76559335,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id53_0003,Celeb-real,0,0.7570767,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id53_0007,Celeb-real,0,0.64579034,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id54_0007,Celeb-real,0,0.39770445,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id56_0000,Celeb-real,0,0.7690802,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id56_0002,Celeb-real,0,0.858244,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id56_0009,Celeb-real,0,0.40792292,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id57_0003,Celeb-real,0,0.7725307,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id57_0007,Celeb-real,0,0.6401861,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id58_0002,Celeb-real,0,0.6136997,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id6_0002,Celeb-real,0,0.91730267,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id6_0005,Celeb-real,0,0.7394224,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id7_0006,Celeb-real,0,0.5978427,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id8_0000,Celeb-real,0,0.37456188,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id8_0009,Celeb-real,0,0.40969306,Celeb-DF,last epoch
+Celeb-DF__Celeb-real__id9_0000,Celeb-real,0,0.44445926,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00011,YouTube-real,0,0.5302365,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00021,YouTube-real,0,0.5654188,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00023,YouTube-real,0,0.3023911,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00024,YouTube-real,0,0.26549944,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00036,YouTube-real,0,0.5459591,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00047,YouTube-real,0,0.32852945,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00048,YouTube-real,0,0.82161736,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00061,YouTube-real,0,0.34246156,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00063,YouTube-real,0,0.3584653,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00076,YouTube-real,0,0.44294524,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00082,YouTube-real,0,0.47025004,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00092,YouTube-real,0,0.554885,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00095,YouTube-real,0,0.34356195,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00106,YouTube-real,0,0.39805537,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00119,YouTube-real,0,0.4449416,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00133,YouTube-real,0,0.43188366,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00138,YouTube-real,0,0.8092759,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00168,YouTube-real,0,0.7676898,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00170,YouTube-real,0,0.36274344,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00188,YouTube-real,0,0.28180075,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00193,YouTube-real,0,0.21337716,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00194,YouTube-real,0,0.46638986,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00197,YouTube-real,0,0.51098454,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00202,YouTube-real,0,0.7602949,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00207,YouTube-real,0,0.47122324,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00208,YouTube-real,0,0.47530088,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00213,YouTube-real,0,0.4195885,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00227,YouTube-real,0,0.3238076,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00236,YouTube-real,0,0.3422417,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00244,YouTube-real,0,0.8233284,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00250,YouTube-real,0,0.5874699,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00251,YouTube-real,0,0.7479843,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00252,YouTube-real,0,0.4932865,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00253,YouTube-real,0,0.6680145,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00254,YouTube-real,0,0.47530088,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00255,YouTube-real,0,0.2220247,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00256,YouTube-real,0,0.344664,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00257,YouTube-real,0,0.57821,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00258,YouTube-real,0,0.60498255,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00259,YouTube-real,0,0.23757592,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00260,YouTube-real,0,0.692226,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00261,YouTube-real,0,0.37960833,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00262,YouTube-real,0,0.5523888,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00263,YouTube-real,0,0.4647801,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00264,YouTube-real,0,0.4368923,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00265,YouTube-real,0,0.614394,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00266,YouTube-real,0,0.59490436,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00267,YouTube-real,0,0.27474037,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00268,YouTube-real,0,0.9235924,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00269,YouTube-real,0,0.48108816,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00270,YouTube-real,0,0.48468494,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00271,YouTube-real,0,0.7725307,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00272,YouTube-real,0,0.5677569,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00273,YouTube-real,0,0.44394696,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00274,YouTube-real,0,0.50768983,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00275,YouTube-real,0,0.67661995,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00276,YouTube-real,0,0.20753574,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00277,YouTube-real,0,0.4619724,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00278,YouTube-real,0,0.58959824,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00279,YouTube-real,0,0.77932185,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00280,YouTube-real,0,0.78332627,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00281,YouTube-real,0,0.57033134,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00282,YouTube-real,0,0.49841312,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00283,YouTube-real,0,0.91964257,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00284,YouTube-real,0,0.77932185,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00285,YouTube-real,0,0.83169055,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00286,YouTube-real,0,0.9032942,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00287,YouTube-real,0,0.65885663,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00288,YouTube-real,0,0.37983838,Celeb-DF,last epoch
+Celeb-DF__YouTube-real__00289,YouTube-real,0,0.36954254,Celeb-DF,last epoch
+Celeb-DF__Celeb-synthesis__id0_id16_0003,Celeb-synthesis,1,0.75635755,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id0_id16_0004,Celeb-synthesis,1,0.57182634,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id0_id16_0007,Celeb-synthesis,1,0.8568123,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id0_id1_0000,Celeb-synthesis,1,0.8951567,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id0_id1_0001,Celeb-synthesis,1,0.8250265,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id0_id1_0005,Celeb-synthesis,1,0.82104415,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id0_id21_0000,Celeb-synthesis,1,0.9184803,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id0_id26_0009,Celeb-synthesis,1,0.8795612,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id0_id3_0007,Celeb-synthesis,1,0.85096467,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id0_id6_0007,Celeb-synthesis,1,0.8697146,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id10_id11_0001,Celeb-synthesis,1,0.78133065,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id10_id11_0004,Celeb-synthesis,1,0.6951311,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id10_id12_0001,Celeb-synthesis,1,0.78727776,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id10_id12_0004,Celeb-synthesis,1,0.8327813,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id10_id13_0001,Celeb-synthesis,1,0.82275945,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id10_id13_0004,Celeb-synthesis,1,0.84645087,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id10_id13_0007,Celeb-synthesis,1,0.52542967,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id10_id7_0001,Celeb-synthesis,1,0.7826625,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id10_id7_0004,Celeb-synthesis,1,0.83169055,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id10_id7_0005,Celeb-synthesis,1,0.7217432,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id10_id7_0008,Celeb-synthesis,1,0.84286314,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id11_id7_0008,Celeb-synthesis,1,0.81640637,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id12_id10_0002,Celeb-synthesis,1,0.30445513,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id12_id10_0005,Celeb-synthesis,1,0.8489722,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id12_id7_0006,Celeb-synthesis,1,0.728362,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id13_id10_0005,Celeb-synthesis,1,0.7937462,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id13_id10_0008,Celeb-synthesis,1,0.7752647,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id13_id7_0000,Celeb-synthesis,1,0.35801628,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id13_id7_0012,Celeb-synthesis,1,0.4527174,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id0_0011,Celeb-synthesis,1,0.8548847,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id1_0011,Celeb-synthesis,1,0.76977324,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id20_0000,Celeb-synthesis,1,0.9407897,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id20_0006,Celeb-synthesis,1,0.9500415,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id20_0012,Celeb-synthesis,1,0.89552265,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id21_0002,Celeb-synthesis,1,0.94165415,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id23_0011,Celeb-synthesis,1,0.896614,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id28_0005,Celeb-synthesis,1,0.87536144,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id2_0001,Celeb-synthesis,1,0.9032942,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id2_0006,Celeb-synthesis,1,0.9462003,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id2_0011,Celeb-synthesis,1,0.91730267,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id3_0009,Celeb-synthesis,1,0.9026096,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id3_0010,Celeb-synthesis,1,0.9032942,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id3_0011,Celeb-synthesis,1,0.90665317,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id6_0001,Celeb-synthesis,1,0.8864204,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id16_id6_0011,Celeb-synthesis,1,0.8984105,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id0_0000,Celeb-synthesis,1,0.8958876,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id16_0000,Celeb-synthesis,1,0.8998277,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id16_0007,Celeb-synthesis,1,0.80069196,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id1_0000,Celeb-synthesis,1,0.8620035,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id21_0000,Celeb-synthesis,1,0.87321484,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id23_0000,Celeb-synthesis,1,0.8962514,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id23_0009,Celeb-synthesis,1,0.91730267,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id26_0006,Celeb-synthesis,1,0.8688268,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id28_0001,Celeb-synthesis,1,0.8025555,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id2_0000,Celeb-synthesis,1,0.8836382,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id2_0003,Celeb-synthesis,1,0.8679338,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id2_0007,Celeb-synthesis,1,0.8322367,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id31_0009,Celeb-synthesis,1,0.91964257,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id3_0000,Celeb-synthesis,1,0.8906752,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id3_0007,Celeb-synthesis,1,0.8449215,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id6_0000,Celeb-synthesis,1,0.89733595,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id17_id9_0000,Celeb-synthesis,1,0.8327813,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id19_id20_0000,Celeb-synthesis,1,0.9230392,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id19_id20_0004,Celeb-synthesis,1,0.9458012,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id19_id23_0001,Celeb-synthesis,1,0.9348725,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id0_0007,Celeb-synthesis,1,0.8836382,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id16_0004,Celeb-synthesis,1,0.9241418,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id16_0007,Celeb-synthesis,1,0.8587186,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id17_0007,Celeb-synthesis,1,0.87321484,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id20_0001,Celeb-synthesis,1,0.9130583,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id20_0002,Celeb-synthesis,1,0.8906752,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id23_0006,Celeb-synthesis,1,0.9353465,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id2_0002,Celeb-synthesis,1,0.8929365,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id2_0007,Celeb-synthesis,1,0.8824279,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id3_0002,Celeb-synthesis,1,0.87621135,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id3_0003,Celeb-synthesis,1,0.9142907,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id3_0006,Celeb-synthesis,1,0.92788786,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id3_0007,Celeb-synthesis,1,0.8674854,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id3_0009,Celeb-synthesis,1,0.78530854,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id4_0007,Celeb-synthesis,1,0.8596637,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id1_id9_0007,Celeb-synthesis,1,0.87831426,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id20_id0_0006,Celeb-synthesis,1,0.91789335,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id20_id19_0002,Celeb-synthesis,1,0.8610715,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id20_id1_0003,Celeb-synthesis,1,0.49865723,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id20_id1_0007,Celeb-synthesis,1,0.89733595,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id20_id31_0006,Celeb-synthesis,1,0.92892635,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id20_id31_0008,Celeb-synthesis,1,0.6897238,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id20_id37_0004,Celeb-synthesis,1,0.9219218,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id20_id9_0008,Celeb-synthesis,1,0.73411953,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id21_id19_0005,Celeb-synthesis,1,0.8933094,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id21_id19_0009,Celeb-synthesis,1,0.93439513,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id21_id20_0006,Celeb-synthesis,1,0.93439513,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id21_id28_0001,Celeb-synthesis,1,0.9012275,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id21_id28_0009,Celeb-synthesis,1,0.9284088,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id21_id2_0000,Celeb-synthesis,1,0.8987666,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id21_id2_0002,Celeb-synthesis,1,0.9309621,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id21_id3_0009,Celeb-synthesis,1,0.936285,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id21_id4_0002,Celeb-synthesis,1,0.9207897,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id21_id6_0005,Celeb-synthesis,1,0.87621135,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id21_id9_0008,Celeb-synthesis,1,0.89218736,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id22_id21_0005,Celeb-synthesis,1,0.8958876,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id22_id25_0001,Celeb-synthesis,1,0.8840393,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id22_id26_0005,Celeb-synthesis,1,0.6753365,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id22_id27_0001,Celeb-synthesis,1,0.84234506,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id22_id27_0005,Celeb-synthesis,1,0.8872046,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id22_id28_0006,Celeb-synthesis,1,0.7866228,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id23_id16_0003,Celeb-synthesis,1,0.85776806,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id23_id19_0000,Celeb-synthesis,1,0.9079672,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id23_id26_0003,Celeb-synthesis,1,0.754915,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id23_id2_0007,Celeb-synthesis,1,0.9309621,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id23_id35_0006,Celeb-synthesis,1,0.8987666,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id23_id35_0009,Celeb-synthesis,1,0.9184803,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id23_id3_0004,Celeb-synthesis,1,0.7704648,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id23_id3_0009,Celeb-synthesis,1,0.92788786,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id24_id19_0000,Celeb-synthesis,1,0.91367656,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id24_id20_0009,Celeb-synthesis,1,0.91730267,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id24_id21_0006,Celeb-synthesis,1,0.8736466,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id24_id26_0004,Celeb-synthesis,1,0.937669,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id24_id26_0009,Celeb-synthesis,1,0.92683524,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id25_id19_0002,Celeb-synthesis,1,0.8984105,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id25_id19_0008,Celeb-synthesis,1,0.94815457,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id25_id21_0005,Celeb-synthesis,1,0.91550726,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id25_id23_0010,Celeb-synthesis,1,0.8864204,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id25_id24_0003,Celeb-synthesis,1,0.86385167,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id25_id28_0003,Celeb-synthesis,1,0.82893884,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id25_id28_0010,Celeb-synthesis,1,0.77321637,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id26_id16_0001,Celeb-synthesis,1,0.7839885,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id26_id1_0002,Celeb-synthesis,1,0.88161486,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id26_id28_0002,Celeb-synthesis,1,0.89256257,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id26_id2_0005,Celeb-synthesis,1,0.64735246,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id26_id3_0002,Celeb-synthesis,1,0.8899121,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id27_id19_0001,Celeb-synthesis,1,0.9324533,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id27_id21_0002,Celeb-synthesis,1,0.85776806,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id27_id21_0008,Celeb-synthesis,1,0.908618,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id27_id22_0007,Celeb-synthesis,1,0.7659437,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id27_id23_0008,Celeb-synthesis,1,0.9273633,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id27_id24_0007,Celeb-synthesis,1,0.5544478,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id27_id25_0008,Celeb-synthesis,1,0.86838096,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id27_id26_0006,Celeb-synthesis,1,0.86613256,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id28_id0_0009,Celeb-synthesis,1,0.85776806,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id28_id20_0006,Celeb-synthesis,1,0.9073123,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id28_id20_0008,Celeb-synthesis,1,0.86703575,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id28_id21_0006,Celeb-synthesis,1,0.8868131,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id28_id26_0000,Celeb-synthesis,1,0.8891444,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id28_id35_0008,Celeb-synthesis,1,0.82893884,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id28_id3_0001,Celeb-synthesis,1,0.73829186,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id28_id3_0004,Celeb-synthesis,1,0.63973606,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id28_id4_0000,Celeb-synthesis,1,0.50781184,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id28_id4_0006,Celeb-synthesis,1,0.8543993,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id28_id6_0006,Celeb-synthesis,1,0.9124362,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id28_id9_0000,Celeb-synthesis,1,0.9241418,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id29_id30_0000,Celeb-synthesis,1,0.9334308,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id29_id30_0009,Celeb-synthesis,1,0.8558512,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id29_id32_0000,Celeb-synthesis,1,0.9105454,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id29_id32_0003,Celeb-synthesis,1,0.7078088,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id29_id35_0000,Celeb-synthesis,1,0.936285,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id29_id37_0005,Celeb-synthesis,1,0.87450653,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id29_id37_0008,Celeb-synthesis,1,0.88161486,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id29_id37_0009,Celeb-synthesis,1,0.89368117,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id29_id38_0008,Celeb-synthesis,1,0.85919183,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id2_id0_0002,Celeb-synthesis,1,0.9005298,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id2_id0_0008,Celeb-synthesis,1,0.90665317,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id2_id16_0004,Celeb-synthesis,1,0.9046505,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id2_id1_0004,Celeb-synthesis,1,0.8840393,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id2_id26_0001,Celeb-synthesis,1,0.7839885,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id2_id28_0003,Celeb-synthesis,1,0.8998277,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id2_id3_0008,Celeb-synthesis,1,0.8976953,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id2_id6_0002,Celeb-synthesis,1,0.89947516,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id2_id9_0008,Celeb-synthesis,1,0.83867973,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id20_0004,Celeb-synthesis,1,0.81815636,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id21_0002,Celeb-synthesis,1,0.89912134,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id21_0005,Celeb-synthesis,1,0.84645087,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id23_0002,Celeb-synthesis,1,0.9012275,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id23_0007,Celeb-synthesis,1,0.9309621,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id26_0004,Celeb-synthesis,1,0.6614857,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id26_0006,Celeb-synthesis,1,0.8484707,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id28_0000,Celeb-synthesis,1,0.8596637,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id28_0004,Celeb-synthesis,1,0.8587186,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id28_0006,Celeb-synthesis,1,0.8656789,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id32_0006,Celeb-synthesis,1,0.74054986,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id34_0003,Celeb-synthesis,1,0.8812066,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id35_0009,Celeb-synthesis,1,0.9324533,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id3_0002,Celeb-synthesis,1,0.86613256,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id3_0006,Celeb-synthesis,1,0.891055,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id4_0001,Celeb-synthesis,1,0.9124362,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id30_id6_0007,Celeb-synthesis,1,0.93195957,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id31_id16_0002,Celeb-synthesis,1,0.91490096,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id31_id2_0004,Celeb-synthesis,1,0.91367656,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id31_id30_0009,Celeb-synthesis,1,0.9252299,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id31_id33_0008,Celeb-synthesis,1,0.9079672,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id31_id33_0009,Celeb-synthesis,1,0.920218,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id32_id31_0006,Celeb-synthesis,1,0.6761924,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id32_id31_0008,Celeb-synthesis,1,0.88523525,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id32_id33_0002,Celeb-synthesis,1,0.87536144,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id32_id33_0004,Celeb-synthesis,1,0.7641884,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id33_id29_0004,Celeb-synthesis,1,0.70089483,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id33_id32_0006,Celeb-synthesis,1,0.8962514,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id33_id38_0001,Celeb-synthesis,1,0.937669,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id34_id29_0008,Celeb-synthesis,1,0.71701187,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id34_id32_0007,Celeb-synthesis,1,0.619241,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id34_id33_0002,Celeb-synthesis,1,0.9230392,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id34_id33_0005,Celeb-synthesis,1,0.86838096,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id35_id16_0004,Celeb-synthesis,1,0.9314625,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id35_id16_0007,Celeb-synthesis,1,0.87705624,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id35_id20_0007,Celeb-synthesis,1,0.8620035,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id35_id23_0007,Celeb-synthesis,1,0.87321484,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id35_id26_0003,Celeb-synthesis,1,0.93045825,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id35_id28_0006,Celeb-synthesis,1,0.8987666,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id35_id30_0006,Celeb-synthesis,1,0.882022,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id35_id31_0006,Celeb-synthesis,1,0.9407897,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id35_id31_0007,Celeb-synthesis,1,0.87914675,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id35_id31_0009,Celeb-synthesis,1,0.72564864,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id35_id32_0007,Celeb-synthesis,1,0.8524448,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id35_id34_0002,Celeb-synthesis,1,0.7162186,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id1_0002,Celeb-synthesis,1,0.86153823,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id21_0000,Celeb-synthesis,1,0.5720057,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id21_0005,Celeb-synthesis,1,0.85633236,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id28_0007,Celeb-synthesis,1,0.83169055,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id28_0008,Celeb-synthesis,1,0.8998277,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id29_0002,Celeb-synthesis,1,0.8701566,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id2_0009,Celeb-synthesis,1,0.8679338,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id31_0008,Celeb-synthesis,1,0.8844391,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id34_0008,Celeb-synthesis,1,0.8824279,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id35_0001,Celeb-synthesis,1,0.88161486,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id35_0005,Celeb-synthesis,1,0.89029425,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id38_0009,Celeb-synthesis,1,0.8633916,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id3_0004,Celeb-synthesis,1,0.891055,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id3_0006,Celeb-synthesis,1,0.89368117,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id37_id4_0000,Celeb-synthesis,1,0.8080672,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id38_id30_0006,Celeb-synthesis,1,0.92944044,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id38_id33_0005,Celeb-synthesis,1,0.91490096,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id38_id34_0003,Celeb-synthesis,1,0.8620035,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id38_id34_0004,Celeb-synthesis,1,0.91730267,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id39_id44_0000,Celeb-synthesis,1,0.8958876,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id39_id44_0008,Celeb-synthesis,1,0.7725307,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id39_id47_0004,Celeb-synthesis,1,0.7512834,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id3_id16_0001,Celeb-synthesis,1,0.86522406,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id3_id1_0001,Celeb-synthesis,1,0.78332627,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id3_id20_0008,Celeb-synthesis,1,0.9257686,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id3_id28_0001,Celeb-synthesis,1,0.76100606,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id3_id28_0002,Celeb-synthesis,1,0.8086723,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id3_id28_0009,Celeb-synthesis,1,0.94699025,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id3_id2_0001,Celeb-synthesis,1,0.7937462,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id3_id4_0001,Celeb-synthesis,1,0.77321637,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id3_id6_0001,Celeb-synthesis,1,0.8146434,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id3_id9_0001,Celeb-synthesis,1,0.7356416,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id3_id9_0003,Celeb-synthesis,1,0.920218,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id42_id40_0001,Celeb-synthesis,1,0.91367656,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id43_id39_0000,Celeb-synthesis,1,0.6118459,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id43_id40_0005,Celeb-synthesis,1,0.62406445,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id44_id41_0005,Celeb-synthesis,1,0.3768524,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id44_id42_0001,Celeb-synthesis,1,0.5970206,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id44_id45_0000,Celeb-synthesis,1,0.83867973,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id45_id39_0008,Celeb-synthesis,1,0.87321484,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id45_id47_0002,Celeb-synthesis,1,0.41644064,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id46_id39_0000,Celeb-synthesis,1,0.49102882,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id46_id41_0000,Celeb-synthesis,1,0.32167304,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id46_id45_0001,Celeb-synthesis,1,0.77321637,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id47_id43_0007,Celeb-synthesis,1,0.5053709,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id48_id41_0001,Celeb-synthesis,1,0.8998277,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id48_id45_0002,Celeb-synthesis,1,0.64556694,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id48_id47_0008,Celeb-synthesis,1,0.56559867,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id49_id52_0005,Celeb-synthesis,1,0.7879312,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id49_id52_0007,Celeb-synthesis,1,0.553727,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id0_0000,Celeb-synthesis,1,0.82782817,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id0_0001,Celeb-synthesis,1,0.74761593,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id0_0004,Celeb-synthesis,1,0.51061857,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id1_0002,Celeb-synthesis,1,0.7905303,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id1_0003,Celeb-synthesis,1,0.9235924,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id20_0000,Celeb-synthesis,1,0.82893884,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id20_0001,Celeb-synthesis,1,0.79117644,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id20_0008,Celeb-synthesis,1,0.91181,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id21_0004,Celeb-synthesis,1,0.5221413,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id21_0009,Celeb-synthesis,1,0.83548355,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id23_0006,Celeb-synthesis,1,0.9019207,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id26_0007,Celeb-synthesis,1,0.7745834,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id28_0006,Celeb-synthesis,1,0.8969756,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id2_0003,Celeb-synthesis,1,0.9329437,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id30_0000,Celeb-synthesis,1,0.8322367,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id37_0006,Celeb-synthesis,1,0.896614,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id6_0002,Celeb-synthesis,1,0.8311431,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id4_id6_0008,Celeb-synthesis,1,0.91490096,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id50_id49_0001,Celeb-synthesis,1,0.74945414,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id50_id53_0000,Celeb-synthesis,1,0.7592254,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id50_id56_0005,Celeb-synthesis,1,0.42763573,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id51_id50_0008,Celeb-synthesis,1,0.9167081,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id51_id57_0004,Celeb-synthesis,1,0.87321484,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id52_id50_0007,Celeb-synthesis,1,0.7329743,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id52_id58_0005,Celeb-synthesis,1,0.8697146,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id53_id52_0003,Celeb-synthesis,1,0.81757444,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id53_id57_0005,Celeb-synthesis,1,0.64243245,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id53_id58_0005,Celeb-synthesis,1,0.6043989,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id54_id49_0003,Celeb-synthesis,1,0.7975568,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id54_id56_0000,Celeb-synthesis,1,0.7718435,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id54_id56_0006,Celeb-synthesis,1,0.8244619,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id54_id58_0006,Celeb-synthesis,1,0.81873685,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id55_id57_0002,Celeb-synthesis,1,0.72564864,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id56_id51_0000,Celeb-synthesis,1,0.8311431,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id56_id54_0007,Celeb-synthesis,1,0.81047887,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id56_id55_0009,Celeb-synthesis,1,0.40721554,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id56_id57_0007,Celeb-synthesis,1,0.83004373,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id57_id51_0000,Celeb-synthesis,1,0.88602656,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id57_id53_0006,Celeb-synthesis,1,0.76629364,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id58_id57_0008,Celeb-synthesis,1,0.8238959,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id0_0005,Celeb-synthesis,1,0.9309621,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id16_0005,Celeb-synthesis,1,0.9142907,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id1_0005,Celeb-synthesis,1,0.9053223,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id1_0007,Celeb-synthesis,1,0.91730267,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id20_0007,Celeb-synthesis,1,0.9329437,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id21_0006,Celeb-synthesis,1,0.8449215,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id23_0001,Celeb-synthesis,1,0.87831426,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id23_0006,Celeb-synthesis,1,0.6796041,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id28_0002,Celeb-synthesis,1,0.9309621,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id2_0005,Celeb-synthesis,1,0.9329437,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id2_0008,Celeb-synthesis,1,0.9348725,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id3_0005,Celeb-synthesis,1,0.87831426,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id6_id9_0006,Celeb-synthesis,1,0.79692537,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id7_id10_0009,Celeb-synthesis,1,0.8543993,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id7_id11_0007,Celeb-synthesis,1,0.82104415,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id7_id11_0009,Celeb-synthesis,1,0.7595823,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id7_id13_0009,Celeb-synthesis,1,0.8250265,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id8_id0_0002,Celeb-synthesis,1,0.8899121,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id8_id3_0003,Celeb-synthesis,1,0.85729086,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id8_id5_0008,Celeb-synthesis,1,0.8255897,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id8_id6_0002,Celeb-synthesis,1,0.929951,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id0_0000,Celeb-synthesis,1,0.6139312,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id0_0006,Celeb-synthesis,1,0.79565805,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id16_0000,Celeb-synthesis,1,0.7752647,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id16_0007,Celeb-synthesis,1,0.7509182,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id1_0000,Celeb-synthesis,1,0.53400505,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id20_0002,Celeb-synthesis,1,0.9284088,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id23_0009,Celeb-synthesis,1,0.9130583,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id26_0000,Celeb-synthesis,1,0.6586371,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id2_0000,Celeb-synthesis,1,0.580471,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id2_0006,Celeb-synthesis,1,0.8524448,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id2_0008,Celeb-synthesis,1,0.46599495,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id3_0000,Celeb-synthesis,1,0.6050992,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id3_0009,Celeb-synthesis,1,0.8899121,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id6_0000,Celeb-synthesis,1,0.7122322,Celeb-DF,best val epoch
+Celeb-DF__Celeb-synthesis__id9_id6_0005,Celeb-synthesis,1,0.908618,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id0_0001,Celeb-real,0,0.575588,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id10_0001,Celeb-real,0,0.8333246,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id10_0007,Celeb-real,0,0.44803378,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id11_0006,Celeb-real,0,0.76838577,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id11_0008,Celeb-real,0,0.78464925,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id12_0000,Celeb-real,0,0.8238959,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id12_0005,Celeb-real,0,0.6649755,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id13_0004,Celeb-real,0,0.7352616,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id13_0011,Celeb-real,0,0.48925945,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id13_0013,Celeb-real,0,0.7690802,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id16_0007,Celeb-real,0,0.8370879,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id16_0010,Celeb-real,0,0.8524448,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id16_0011,Celeb-real,0,0.7937462,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id17_0000,Celeb-real,0,0.87578696,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id17_0002,Celeb-real,0,0.85776806,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id19_0005,Celeb-real,0,0.71701187,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id19_0007,Celeb-real,0,0.8193158,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id1_0001,Celeb-real,0,0.83601975,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id1_0006,Celeb-real,0,0.88483775,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id1_0007,Celeb-real,0,0.85195285,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id1_0008,Celeb-real,0,0.5250035,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id20_0008,Celeb-real,0,0.54447216,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id21_0006,Celeb-real,0,0.86613256,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id21_0009,Celeb-real,0,0.9073123,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id22_0000,Celeb-real,0,0.39012727,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id22_0009,Celeb-real,0,0.64400125,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id23_0001,Celeb-real,0,0.6943027,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id24_0009,Celeb-real,0,0.81699115,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id25_0010,Celeb-real,0,0.7053793,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id26_0008,Celeb-real,0,0.8098782,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id27_0008,Celeb-real,0,0.8333246,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id27_0009,Celeb-real,0,0.63928574,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id28_0004,Celeb-real,0,0.46461308,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id28_0007,Celeb-real,0,0.8370879,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id28_0009,Celeb-real,0,0.7442848,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id29_0008,Celeb-real,0,0.68763,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id29_0009,Celeb-real,0,0.77662295,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id2_0001,Celeb-real,0,0.7752647,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id2_0002,Celeb-real,0,0.7531037,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id2_0003,Celeb-real,0,0.7025301,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id2_0004,Celeb-real,0,0.8740772,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id2_0008,Celeb-real,0,0.88038635,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id30_0007,Celeb-real,0,0.9124362,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id31_0003,Celeb-real,0,0.77321637,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id31_0004,Celeb-real,0,0.8349459,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id31_0007,Celeb-real,0,0.8539127,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id32_0002,Celeb-real,0,0.79438496,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id32_0003,Celeb-real,0,0.7329743,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id32_0006,Celeb-real,0,0.5437038,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id32_0008,Celeb-real,0,0.8204694,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id33_0002,Celeb-real,0,0.81699115,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id33_0005,Celeb-real,0,0.8906752,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id33_0008,Celeb-real,0,0.728362,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id34_0006,Celeb-real,0,0.86293024,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id35_0000,Celeb-real,0,0.85776806,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id35_0003,Celeb-real,0,0.9230392,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id35_0008,Celeb-real,0,0.708616,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id36_0000,Celeb-real,0,0.8951567,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id36_0001,Celeb-real,0,0.6675812,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id36_0002,Celeb-real,0,0.8976953,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id36_0006,Celeb-real,0,0.90397453,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id36_0008,Celeb-real,0,0.7962924,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id37_0004,Celeb-real,0,0.7217432,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id37_0005,Celeb-real,0,0.80746067,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id37_0009,Celeb-real,0,0.84389514,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id39_0004,Celeb-real,0,0.7483523,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id39_0005,Celeb-real,0,0.68215036,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id3_0001,Celeb-real,0,0.6261242,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id3_0002,Celeb-real,0,0.6955449,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id3_0008,Celeb-real,0,0.83761996,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id40_0003,Celeb-real,0,0.39396778,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id40_0009,Celeb-real,0,0.6992544,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id42_0002,Celeb-real,0,0.44815457,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id43_0001,Celeb-real,0,0.5227504,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id43_0002,Celeb-real,0,0.5452555,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id43_0006,Celeb-real,0,0.8392076,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id44_0001,Celeb-real,0,0.35420966,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id44_0003,Celeb-real,0,0.6627965,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id45_0003,Celeb-real,0,0.5890074,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id46_0000,Celeb-real,0,0.25460163,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id48_0000,Celeb-real,0,0.5730812,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id48_0003,Celeb-real,0,0.6846858,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id49_0004,Celeb-real,0,0.42304087,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id4_0004,Celeb-real,0,0.33545968,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id50_0000,Celeb-real,0,0.4508127,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id50_0003,Celeb-real,0,0.43380156,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id50_0006,Celeb-real,0,0.7574357,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id51_0001,Celeb-real,0,0.50146484,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id51_0005,Celeb-real,0,0.6846858,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id51_0006,Celeb-real,0,0.7295198,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id52_0001,Celeb-real,0,0.78858316,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id52_0002,Celeb-real,0,0.48346546,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id53_0000,Celeb-real,0,0.76559335,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id53_0003,Celeb-real,0,0.7570767,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id53_0007,Celeb-real,0,0.64579034,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id54_0007,Celeb-real,0,0.39770445,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id56_0000,Celeb-real,0,0.7690802,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id56_0002,Celeb-real,0,0.858244,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id56_0009,Celeb-real,0,0.40792292,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id57_0003,Celeb-real,0,0.7725307,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id57_0007,Celeb-real,0,0.6401861,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id58_0002,Celeb-real,0,0.6136997,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id6_0002,Celeb-real,0,0.91730267,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id6_0005,Celeb-real,0,0.7394224,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id7_0006,Celeb-real,0,0.5978427,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id8_0000,Celeb-real,0,0.37456188,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id8_0009,Celeb-real,0,0.40969306,Celeb-DF,best val epoch
+Celeb-DF__Celeb-real__id9_0000,Celeb-real,0,0.44445926,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00011,YouTube-real,0,0.5302365,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00021,YouTube-real,0,0.5654188,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00023,YouTube-real,0,0.3023911,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00024,YouTube-real,0,0.26549944,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00036,YouTube-real,0,0.5459591,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00047,YouTube-real,0,0.32852945,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00048,YouTube-real,0,0.82161736,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00061,YouTube-real,0,0.34246156,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00063,YouTube-real,0,0.3584653,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00076,YouTube-real,0,0.44294524,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00082,YouTube-real,0,0.47025004,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00092,YouTube-real,0,0.554885,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00095,YouTube-real,0,0.34356195,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00106,YouTube-real,0,0.39805537,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00119,YouTube-real,0,0.4449416,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00133,YouTube-real,0,0.43188366,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00138,YouTube-real,0,0.8092759,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00168,YouTube-real,0,0.7676898,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00170,YouTube-real,0,0.36274344,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00188,YouTube-real,0,0.28180075,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00193,YouTube-real,0,0.21337716,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00194,YouTube-real,0,0.46638986,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00197,YouTube-real,0,0.51098454,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00202,YouTube-real,0,0.7602949,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00207,YouTube-real,0,0.47122324,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00208,YouTube-real,0,0.47530088,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00213,YouTube-real,0,0.4195885,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00227,YouTube-real,0,0.3238076,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00236,YouTube-real,0,0.3422417,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00244,YouTube-real,0,0.8233284,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00250,YouTube-real,0,0.5874699,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00251,YouTube-real,0,0.7479843,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00252,YouTube-real,0,0.4932865,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00253,YouTube-real,0,0.6680145,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00254,YouTube-real,0,0.47530088,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00255,YouTube-real,0,0.2220247,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00256,YouTube-real,0,0.344664,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00257,YouTube-real,0,0.57821,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00258,YouTube-real,0,0.60498255,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00259,YouTube-real,0,0.23757592,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00260,YouTube-real,0,0.692226,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00261,YouTube-real,0,0.37960833,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00262,YouTube-real,0,0.5523888,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00263,YouTube-real,0,0.4647801,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00264,YouTube-real,0,0.4368923,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00265,YouTube-real,0,0.614394,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00266,YouTube-real,0,0.59490436,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00267,YouTube-real,0,0.27474037,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00268,YouTube-real,0,0.9235924,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00269,YouTube-real,0,0.48108816,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00270,YouTube-real,0,0.48468494,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00271,YouTube-real,0,0.7725307,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00272,YouTube-real,0,0.5677569,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00273,YouTube-real,0,0.44394696,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00274,YouTube-real,0,0.50768983,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00275,YouTube-real,0,0.67661995,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00276,YouTube-real,0,0.20753574,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00277,YouTube-real,0,0.4619724,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00278,YouTube-real,0,0.58959824,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00279,YouTube-real,0,0.77932185,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00280,YouTube-real,0,0.78332627,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00281,YouTube-real,0,0.57033134,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00282,YouTube-real,0,0.49841312,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00283,YouTube-real,0,0.91964257,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00284,YouTube-real,0,0.77932185,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00285,YouTube-real,0,0.83169055,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00286,YouTube-real,0,0.9032942,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00287,YouTube-real,0,0.65885663,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00288,YouTube-real,0,0.37983838,Celeb-DF,best val epoch
+Celeb-DF__YouTube-real__00289,YouTube-real,0,0.36954254,Celeb-DF,best val epoch
