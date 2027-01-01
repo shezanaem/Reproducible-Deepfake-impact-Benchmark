@@ -1,0 +1,13 @@
+category,weights,errors,Variance share,Drop-one change,±50% change
+AI-generated,Original 1/3,FN,human,human,content
+AI-generated,Original 1/3,FN+FP,human,human,content
+AI-generated,Original 1/3,FP,model,model,content
+AI-generated,Proposed,FN,human,human,model
+AI-generated,Proposed,FN+FP,human,human,model
+AI-generated,Proposed,FP,model,model,model
+Face forgery,Original 1/3,FN,human,human,content
+Face forgery,Original 1/3,FN+FP,human,human,content
+Face forgery,Original 1/3,FP,human,human,content
+Face forgery,Proposed,FN,human,human,content
+Face forgery,Proposed,FN+FP,human,human,content
+Face forgery,Proposed,FP,human,human,content

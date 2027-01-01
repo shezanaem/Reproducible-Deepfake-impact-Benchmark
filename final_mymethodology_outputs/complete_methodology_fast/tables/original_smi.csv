@@ -1,0 +1,9 @@
+category,level,model,accuracy_on_FN_set,original_AccSMI
+Face forgery,video,SSTGNN,1.0,1.0
+Face forgery,video,TimeT,1.0,1.0
+Face forgery,frame,Effort,0.6491935483870968,0.6540957765886317
+Face forgery,frame,EfficientNet,0.20161290322580644,0.1883519376859375
+AI-generated,video,SSTGNN,0.39608695652173914,0.3925543623777306
+AI-generated,video,TimeT,0.029565217391304348,0.02729110985150063
+AI-generated,frame,Effort,0.8647826086956522,0.8653300283527426
+AI-generated,frame,EfficientNet,0.2569565217391304,0.25428482550027437

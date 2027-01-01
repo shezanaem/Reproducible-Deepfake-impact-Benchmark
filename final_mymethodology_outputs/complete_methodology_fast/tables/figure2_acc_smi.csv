@@ -1,0 +1,9 @@
+,scope,level,model,this_work,paper
+0,Face forgery,video,SSTGNN,1.0,0.72
+1,Face forgery,video,TimeT,1.0,0.561
+2,Face forgery,frame,Effort,0.6540957765886317,0.698
+3,Face forgery,frame,EfficientNet,0.1883519376859375,0.633
+4,Whole dataset,video,SSTGNN,0.44540922026965213,0.741
+5,Whole dataset,video,TimeT,0.11192813245034862,0.586
+6,Whole dataset,frame,Effort,0.8469501838573558,0.379
+7,Whole dataset,frame,EfficientNet,0.24854789498337804,0.596
