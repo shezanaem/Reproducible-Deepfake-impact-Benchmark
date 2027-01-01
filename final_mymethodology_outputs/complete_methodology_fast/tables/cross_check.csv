@@ -1,0 +1,12 @@
+,experiment,dataset,best_here,best_in_paper,mean_abs_difference,same
+0,In-domain,FF++,Effort,SSTGNN,0.22062359874491788,False
+1,In-domain,Celeb-DF,Effort,SSTGNN,0.014113968974615837,False
+2,In-domain,DFDC,Effort,TimeT,0.1691323999377264,False
+3,Cross-domain,Celeb-DF,Effort,SSTGNN,0.14412161260933884,False
+4,Cross-domain,Wild-DF,Effort,TimeT,0.18582711588541667,False
+5,Cross-domain,DFDC,Effort,SSTGNN,0.2072359684190357,False
+6,AI-generated,Kinetics-400,EfficientNet,Effort,0.13974814814814812,False
+7,AI-generated,OpenSora,Effort,SSTGNN,0.05678733521657253,False
+8,AI-generated,Pika,Effort,EfficientNet,0.07543703703703697,False
+9,AI-generated,SVD,Effort,EfficientNet,0.0754720271274619,False
+10,AI-generated,SEINE,Effort,Effort,0.09997968036529681,True
